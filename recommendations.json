@@ -1,142 +1,200 @@
 {
  "generated": "2026-12-06",
  "sample": false,
- "note": "3e mise à jour selon tes retours du 6 déc. : sorties 2025-2026 moins connues. Prix : API Steam, 6 déc. 2026. Durées : estimations indicatives. Avis : les plus utiles de l'année sur Steam.",
+ "note": "Liste refaite selon ta demande : jeux solo avec une fin satisfaisante, et gestion aux mécaniques originales. Tous vérifiés absents de ta bibliothèque Steam. Prix : API Steam, 6 déc. 2026. Durées : estimations indicatives.",
  "games": [
   {
-   "title": "Ore Factory Squad",
-   "appid": 4210580,
+   "title": "Outer Wilds",
+   "appid": 753640,
    "genres": [
-    "Automatisation",
-    "Incrémental",
-    "Coop"
+    "Solo",
+    "Avec une fin",
+    "Exploration",
+    "Mystère"
    ],
-   "why": "Sorti en juillet 2026 : creuser, remplir des contrats et monter son usine automatisée, seul ou jusqu'à 4. Le mélange de MineMogul et de Satisfactory, dans un style plus réaliste que les sims de business habituelles.",
+   "why": "Un système solaire à explorer pour percer un mystère : on ne progresse qu'en comprenant, pas en s'améliorant. L'intérêt grandit à chaque découverte et la fin est l'une des plus marquantes du jeu vidéo.",
    "similar": [
-    "MineMogul",
-    "Satisfactory"
+    "Subnautica",
+    "The Witcher 3"
+   ],
+   "hours": 22,
+   "price": 22.99,
+   "match": 96
+  },
+  {
+   "title": "Sekiro: Shadows Die Twice",
+   "appid": 814380,
+   "genres": [
+    "Solo",
+    "Avec une fin",
+    "Action",
+    "Soulslike"
+   ],
+   "why": "Le soulslike le plus net de FromSoftware : une histoire linéaire, des boss qui marquent chaque étape, et une vraie fin. Pour le joueur d'Elden Ring et de Dark Souls III.",
+   "similar": [
+    "ELDEN RING",
+    "DARK SOULS III"
+   ],
+   "hours": 40,
+   "price": 59.99,
+   "match": 93
+  },
+  {
+   "title": "Titanfall 2",
+   "appid": 1237970,
+   "genres": [
+    "Solo",
+    "Avec une fin",
+    "FPS",
+    "Action"
+   ],
+   "why": "Campagne FPS courte et inventive, avec un mécanisme nouveau à chaque niveau et un rythme sans temps mort. Souvent citée comme l'une des meilleures campagnes FPS.",
+   "similar": [
+    "Call of Duty: Modern Warfare 2",
+    "Witchfire"
+   ],
+   "hours": 9,
+   "price": 29.99,
+   "match": 91
+  },
+  {
+   "title": "God of War",
+   "appid": 1593500,
+   "genres": [
+    "Solo",
+    "Avec une fin",
+    "Action",
+    "Aventure"
+   ],
+   "why": "Aventure solo très écrite, avec des combats qui s'enrichissent au fil du voyage et un but clair du début à la fin.",
+   "similar": [
+    "The Witcher 3",
+    "ELDEN RING"
    ],
    "hours": 30,
-   "price": 12.99,
-   "match": 95
-  },
-  {
-   "title": "FOUNDRY",
-   "appid": 983870,
-   "genres": [
-    "Automatisation",
-    "1re personne",
-    "Gestion"
-   ],
-   "why": "Usine voxel à la 1re personne : creuser, automatiser et agrandir sans limite, entre Satisfactory et Factorio.",
-   "similar": [
-    "Satisfactory",
-    "Factorio"
-   ],
-   "hours": 60,
-   "price": 29.99,
-   "match": 86
-  },
-  {
-   "title": "Chipmatic",
-   "appid": 3780950,
-   "genres": [
-    "Incrémental",
-    "Automatisation"
-   ],
-   "why": "Sorti en avril 2026 : un robot mineur qui creuse jusqu'au noyau terrestre, avec plans à trouver, recherches et améliorations. En promo (-35 %).",
-   "similar": [
-    "MineMogul",
-    "Alchemy Factory"
-   ],
-   "hours": 15,
-   "price": 7.96,
-   "match": 88
-  },
-  {
-   "title": "Nightwater",
-   "appid": 3983860,
-   "genres": [
-    "Survie",
-    "Automatisation"
-   ],
-   "why": "Sorti en septembre 2026 : survie et automatisation, on construit des machines, on s'étend de biome en biome et on traverse les âges jusqu'au phare. -20 % en ce moment.",
-   "similar": [
-    "Satisfactory",
-    "Alchemy Factory"
-   ],
-   "hours": 25,
-   "price": 11.99,
-   "match": 86
-  },
-  {
-   "title": "MISERY",
-   "appid": 2119830,
-   "genres": [
-    "Survie",
-    "Craft",
-    "Post-apo"
-   ],
-   "why": "Survie et construction dans une zone post-soviétique délabrée, en accès anticipé. Dans l'esprit d'Abiotic Factor, en plus sombre.",
-   "similar": [
-    "Abiotic Factor",
-    "SULFUR"
-   ],
-   "hours": 40,
-   "price": 19.95,
-   "match": 85
-  },
-  {
-   "title": "Gray Zone Warfare",
-   "appid": 2479810,
-   "genres": [
-    "FPS",
-    "Simu militaire",
-    "Extraction"
-   ],
-   "why": "FPS tactique réaliste en monde ouvert, en accès anticipé : missions PvE et PvP en équipe, pour le côté militaire de War Thunder.",
-   "similar": [
-    "War Thunder",
-    "Nuclear Option"
-   ],
-   "hours": 80,
-   "price": 39.99,
-   "match": 82
-  },
-  {
-   "title": "Nova Roma",
-   "appid": 2426530,
-   "genres": [
-    "City builder",
-    "Antiquité",
-    "Gestion"
-   ],
-   "why": "Sorti en janvier 2026 : rebâtir Rome sous la colère des dieux (foudre, catastrophes). Pour l'amateur de Foundation et Manor Lords.",
-   "similar": [
-    "Foundation",
-    "Manor Lords"
-   ],
-   "hours": 40,
-   "price": 29.99,
+   "price": 49.99,
    "match": 90
   },
   {
-   "title": "Comté de la Fortune",
-   "appid": 3204330,
+   "title": "Metro Exodus",
+   "appid": 412020,
    "genres": [
-    "City builder",
-    "Médiéval",
-    "Gestion"
+    "Solo",
+    "Avec une fin",
+    "FPS",
+    "Post-apo"
    ],
-   "why": "Un comté médiéval à gérer sur plusieurs villages reliés entre eux, plutôt qu'une seule ville : la suite logique de Foundation et Manor Lords.",
+   "why": "FPS narratif à travers la Russie post-apocalyptique : de grandes zones à fouiller, du craft, et un voyage qui avance vers un but précis.",
+   "similar": [
+    "Fallout 4",
+    "Generation Zero"
+   ],
+   "hours": 25,
+   "price": 29.99,
+   "match": 88
+  },
+  {
+   "title": "CONTROL Ultimate Edition",
+   "appid": 870780,
+   "genres": [
+    "Solo",
+    "Avec une fin",
+    "Action",
+    "Surnaturel"
+   ],
+   "why": "Action à la 3e personne dans un bâtiment fédéral surnaturel : des pouvoirs qui se débloquent au fil de l'histoire et un mystère qu'on résout jusqu'au bout. -85 % en ce moment.",
+   "similar": [
+    "Fallout 4",
+    "Prey"
+   ],
+   "hours": 18,
+   "price": 5.99,
+   "match": 87
+  },
+  {
+   "title": "Indiana Jones et le Cercle Ancien",
+   "appid": 2677660,
+   "genres": [
+    "Solo",
+    "Avec une fin",
+    "Aventure",
+    "Énigmes"
+   ],
+   "why": "Aventure à la 1re personne faite d'exploration, d'énigmes et d'infiltration, avec une histoire bouclée. Très bien reçue.",
+   "similar": [
+    "The Witcher 3",
+    "Assassin's Creed Odyssey"
+   ],
+   "hours": 22,
+   "price": 69.99,
+   "match": 85
+  },
+  {
+   "title": "IXION",
+   "appid": 1113120,
+   "genres": [
+    "Gestion",
+    "Espace",
+    "Avec une fin"
+   ],
+   "why": "Gestion d'une station spatiale en voyage, découpée en chapitres avec une histoire et une fin : on gère l'énergie, la coque et le moral, ce qui change des city builders habituels. -72 % en ce moment.",
+   "similar": [
+    "Frostpunk 2",
+    "Stellaris"
+   ],
+   "hours": 25,
+   "price": 9.51,
+   "match": 90
+  },
+  {
+   "title": "The Wandering Village",
+   "appid": 1121960,
+   "genres": [
+    "Gestion",
+    "City builder",
+    "Original"
+   ],
+   "why": "Ton village est construit sur le dos d'une créature géante qui marche : il faut gérer la relation avec elle autant que ses habitants. Une mécanique qu'on ne retrouve nulle part ailleurs.",
    "similar": [
     "Foundation",
-    "Manor Lords",
-    "Queen's Domain"
+    "Timberborn"
+   ],
+   "hours": 20,
+   "price": 7.39,
+   "match": 86
+  },
+  {
+   "title": "They Are Billions",
+   "appid": 644930,
+   "genres": [
+    "Gestion",
+    "Stratégie",
+    "Avec une fin"
+   ],
+   "why": "Bâtir une colonie steampunk qui doit tenir face à des vagues de milliers de zombies : la gestion sous pression constante, avec une campagne à terminer.",
+   "similar": [
+    "RimWorld",
+    "Frostpunk 2"
    ],
    "hours": 40,
-   "price": 24.99,
-   "match": 89
+   "price": 29.99,
+   "match": 84
+  },
+  {
+   "title": "Dorfromantik",
+   "appid": 1455840,
+   "genres": [
+    "Gestion",
+    "Puzzle",
+    "Original"
+   ],
+   "why": "Construction par tuiles, entre puzzle et city builder : on pose un paysage pièce par pièce pour remplir des objectifs. Court, original et apaisant.",
+   "similar": [
+    "Foundation"
+   ],
+   "hours": 20,
+   "price": 12.99,
+   "match": 80
   }
  ]
 }
