@@ -58,7 +58,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--steel)}
 .revs{display:grid;gap:8px}
 .rev{margin:0;padding:8px 10px;border-radius:8px;font-size:14px;line-height:1.45;border-left:3px solid}
 .rev.pos{border-color:#2f8f5b;background:light-dark(#eef7f1,#16241c)}.rev.neg{border-color:var(--red);background:light-dark(#fbeeee,#2a1819)}
-.rev p{margin:0;overflow-wrap:anywhere}
+.rev p{margin:0;overflow-wrap:anywhere;white-space:pre-line;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .rev.none{border:0;padding:0;font-size:13px;color:var(--mute)}.rev.none a{color:var(--steel)}
 .rev small{display:flex;flex-wrap:wrap;gap:4px 10px;margin-bottom:4px;color:var(--mute);font-size:13px}
 .rev small b{color:var(--ink);font-weight:600}
@@ -117,7 +117,7 @@ const sims = g => [].concat(g.similar || []).filter(Boolean);
 function rev(r, kind, g) {
   const lab = kind === 'pos' ? 'Avis positif le plus utile' : 'Avis négatif le plus utile';
   if (!r || !r.text) return kind === 'neg' && g.reviews.pos ? `<p class="rev none">Aucun avis négatif parmi les plus utiles.</p>` : '';
-  const meta = [`<b>${lab}</b>`, r.author ? esc(r.author) : '', r.hours ? `${esc(Math.round(r.hours).toLocaleString('fr-FR'))} h de jeu` : '',
+  const meta = [`<b>${lab}</b>`, r.author ? esc(r.author) : '', r.votes ? `${esc(Number(r.votes).toLocaleString('fr-FR'))} « utile »` : '', r.hours ? `${esc(Math.round(r.hours).toLocaleString('fr-FR'))} h de jeu` : '',
     r.lang && r.lang !== 'french' ? 'en anglais' : ''].filter(Boolean).join(' · ');
   return `<blockquote class="rev ${kind}"><small>${meta}</small><p>« ${esc(r.text)} »</p>${r.url ? `<a class="more" href="${esc(r.url)}" target="_blank" rel="noopener">Lire l’avis complet</a>` : ''}</blockquote>`;
 }
@@ -219,9 +219,13 @@ $('tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab
 $('reset').addEventListener('click', () => { Object.assign(st, { q: '', own: '', like: '', price: 50, hours: 120, sort: 'match', genres: [] });
   $('q').value = ''; $('own').value = ''; $('like').value = ''; $('price').value = 50; $('hours').value = 120; $('sort').value = 'match'; render(); });
 
-fetch('recommendations.json', { cache: 'no-cache' })
-  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(setup)
+const getJson = (u, opt) => fetch(u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .catch(e => { if (opt) return {}; throw e; });
+Promise.all([getJson('recommendations.json'), getJson('reviews.json', true)])
+  .then(([data, rv]) => {
+    for (const g of data.games || []) { const x = rv[String(g.appid)]; if (x && (x.pos || x.neg)) g.reviews = { ...g.reviews, ...x }; }
+    setup(data);
+  })
   .catch(err => { $('grid').innerHTML = `<p class="err">Impossible de charger recommendations.json (${esc(err.message)}). Ouvre la page via un serveur web.</p>`; });
 }
 </script>
