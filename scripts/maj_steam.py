@@ -1,6 +1,6 @@
 """Met à jour depuis Steam, pour chaque jeu de recommendations.json :
 - img/<appid>.jpg : la jaquette (header), si elle manque ;
-- reviews.json : l'avis positif et l'avis négatif les plus utiles (français, sinon anglais).
+- reviews.json : l'avis positif et l'avis négatif les plus utiles de l'année (français, sinon anglais).
 Un échec sur un jeu n'arrête pas les autres ; les avis déjà connus sont conservés."""
 import json, pathlib, re, time, urllib.parse, urllib.request
 
@@ -26,10 +26,13 @@ def clean(text):
 
 
 def best_review(appid, kind):
+    # API publique (sans clé) IUserReviewsService/GetAppReviews : remplace /appreviews, coupé le 22 oct. 2026
     for lang in ("french", "english"):
-        q = urllib.parse.urlencode({"json": 1, "filter": "all", "language": lang, "review_type": kind,
-                                    "purchase_type": "all", "num_per_page": 5, "day_range": 365})
-        data = json.loads(get(f"https://store.steampowered.com/appreviews/{appid}?{q}"))
+        q = urllib.parse.urlencode({"appid": appid, "filter": 0, "day_range": 365, "languages[0]": lang,
+                                    "review_type": 1 if kind == "positive" else 2, "purchase_type": 1,
+                                    "num_per_page": 5})
+        data = json.loads(get(f"https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?{q}"))
+        data = data.get("response", data)
         for r in data.get("reviews", []):
             text = clean(r.get("review", ""))
             if len(text) >= 20:

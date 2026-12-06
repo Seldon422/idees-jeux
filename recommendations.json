@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-06",
  "sample": false,
- "note": "Tiré de l'analyse de ta bibliothèque (482 entrées, 14 048 h) et de ton goût récent pour les incrémentaux courts. Prix : API Steam, 6 déc. 2026. Durées : estimations indicatives. Avis : les plus utiles en français sur Steam (extraits), 6 déc. 2026.",
+ "note": "Tiré de l'analyse de ta bibliothèque (482 entrées, 14 048 h) et de ton goût récent pour les incrémentaux courts et actifs. Prix : API Steam, 6 déc. 2026. Durées : estimations indicatives. Avis : les plus utiles en français sur Steam (extraits), 6 déc. 2026.",
  "games": [
   {
    "title": "A Game About Digging A Hole",
@@ -9,7 +9,8 @@
    "genres": [
     "Incrémental",
     "Court",
-    "1re personne"
+    "1re personne",
+    "Actif"
    ],
    "why": "Creuser, vendre, améliorer sa pelle, à la 1re personne : la boucle de Can 'Em All en une soirée. Environ 19 000 avis.",
    "similar": [
@@ -34,7 +35,8 @@
    "appid": 3107330,
    "genres": [
     "Incrémental",
-    "Court"
+    "Court",
+    "Actif"
    ],
    "why": "Incrémental court et nerveux, où chaque run débloque de nouvelles améliorations. Environ 14 000 avis.",
    "similar": [
@@ -62,43 +64,13 @@
    }
   },
   {
-   "title": "(the) Gnorp Apologue",
-   "appid": 1473350,
-   "genres": [
-    "Incrémental",
-    "Court"
-   ],
-   "why": "Incrémental avec une vraie fin, plein de mécaniques qui s'emboîtent, environ 11 h.",
-   "similar": [
-    "Can 'Em All"
-   ],
-   "hours": 11,
-   "price": 5.69,
-   "match": 94,
-   "reviews": {
-    "pos": {
-     "author": "Wiinex",
-     "hours": 18.3,
-     "text": "Un jeu extrêmement addictif, complété à 100% en seulement 11 heures!",
-     "lang": "french",
-     "url": "https://steamcommunity.com/id/WinexCS/recommended/1473350/"
-    },
-    "neg": {
-     "author": "Poki",
-     "hours": 11.5,
-     "text": "Super lent, pas satisfaisant. J'suis ptre passée à côté de quelque chose, je sais pas.",
-     "lang": "french",
-     "url": "https://steamcommunity.com/id/pokicat/recommended/1473350/"
-    }
-   }
-  },
-  {
    "title": "Shelldiver",
    "appid": 3862670,
    "genres": [
     "Incrémental",
     "Court",
-    "Exploration"
+    "Exploration",
+    "Actif"
    ],
    "why": "Plongée, pêche et arbre de compétences : une boucle « récolter, vendre, améliorer » d'environ 3 h.",
    "similar": [
@@ -119,94 +91,21 @@
    }
   },
   {
-   "title": "Trainatic",
-   "appid": 3208560,
+   "title": "Dome Keeper",
+   "appid": 1637320,
    "genres": [
     "Incrémental",
-    "Court",
-    "Action"
-   ],
-   "why": "Un train armé qui rase tout pour s'améliorer, en 3 à 5 h.",
-   "similar": [
-    "Can 'Em All"
-   ],
-   "hours": 4,
-   "price": 5.89,
-   "match": 91,
-   "reviews": {
-    "pos": {
-     "author": "olliz",
-     "hours": 8.5,
-     "text": "Voir ce train grandir petit à petit, l’accompagner à travers des environnements variés jusqu’à ce qu’il prenne son…",
-     "lang": "french",
-     "url": "https://steamcommunity.com/id/justolliz/recommended/3208560/"
-    }
-   }
-  },
-  {
-   "title": "Tower Wizard",
-   "appid": 3372980,
-   "genres": [
-    "Incrémental",
-    "Court",
-    "Idle"
-   ],
-   "why": "Idle/clicker de sorcier, environ 12 h pour tout finir.",
-   "similar": [
-    "One Million Coins",
-    "Fortune Mill"
-   ],
-   "hours": 12,
-   "price": 2.99,
-   "match": 89,
-   "reviews": {
-    "pos": {
-     "author": "Falafel glucksman",
-     "hours": 6.5,
-     "text": "Y'a les mauvais jeux incrémentaux : t'es là tu clique un peu les chiffres ils augmentent et puis voilà quoi",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561198057629170/recommended/3372980/"
-    },
-    "neg": {
-     "author": "Phitrapy",
-     "hours": 20.2,
-     "text": "Le jeu vaut son prix, mais vaut-il votre temps?",
-     "lang": "french",
-     "url": "https://steamcommunity.com/id/Phitrapy/recommended/3372980/"
-    }
-   }
-  },
-  {
-   "title": "Ballionaire",
-   "appid": 2667120,
-   "genres": [
     "Roguelite",
-    "Pachinko"
+    "Actif"
    ],
-   "why": "Roguelite pachinko où l'on construit des combos de plus en plus fous, si CloverPit et BALL x PIT t'ont plu.",
+   "why": "Tu creuses toi-même sous ton dôme pour ramener des ressources, puis tu remontes défendre la base contre les vagues : la boucle « récolter, améliorer » avec beaucoup d'action.",
    "similar": [
-    "CloverPit",
-    "BALL x PIT"
+    "Can 'Em All",
+    "MineMogul"
    ],
    "hours": 15,
-   "price": 12.34,
-   "match": 88,
-   "reviews": {
-    "pos": {
-     "author": "Cammy",
-     "hours": 11.9,
-     "text": "Un Pachinko / roguelike sauce Balatro bien foutu, fun, addictif, et plutôt bien paramétrable.",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561198113862025/recommended/2667120/"
-    },
-    "neg": {
-     "author": "Diklo",
-     "hours": 3.9,
-     "text": "Au départ, ça à l'air sympa comme ça...même que c'est hyper addictif, pis ça fait boiiiing, bong, SCHPRLOTCH…",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561198052969530/recommended/2667120/"
-    }
-   }
+   "price": 17.99,
+   "match": 93
   },
   {
    "title": "Oxygen Not Included",

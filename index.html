@@ -66,7 +66,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--steel)}
 .tabs{display:flex;gap:4px;margin-top:18px;border-bottom:2px solid var(--line);overflow-x:auto}
 .tabs button{flex:none;min-height:44px;padding:0 16px;border:0;background:none;cursor:pointer;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;margin-bottom:-2px}
 .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
-.hide{flex-basis:100%;background:none;border:1px solid var(--line);border-radius:6px;min-height:36px;padding:0 10px;cursor:pointer;font-size:14px;color:var(--mute);white-space:nowrap}
+.hide{flex:1 1 calc(50% - 7px);background:none;border:1px solid var(--line);border-radius:6px;min-height:36px;padding:0 10px;cursor:pointer;font-size:14px;color:var(--mute);white-space:nowrap}
 .hide:hover{color:var(--ink);border-color:var(--mute)}
 .empty,.err{padding:40px 0;text-align:center;color:var(--mute)}
 @media(max-width:1100px){.bar{grid-template-columns:repeat(3,minmax(0,1fr))}.bar .q{grid-column:1/-1}}
@@ -84,6 +84,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--steel)}
     <button role="tab" data-tab="all" id="tab-all">À découvrir</button>
     <button role="tab" data-tab="fav" id="tab-fav">Favoris</button>
     <button role="tab" data-tab="hidden" id="tab-hidden">Déjà joués</button>
+    <button role="tab" data-tab="dislikes" id="tab-dislikes">Pas pour moi</button>
   </div>
   <div class="bar">
     <div class="q"><label for="q">Rechercher</label><input type="search" id="q" placeholder="Titre, genre, raison…"></div>
@@ -97,7 +98,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--steel)}
   </div>
   <div class="chips" id="chips" role="group" aria-label="Genres"></div>
   <div class="meta"><span id="count"></span>
-    <button class="link" id="reset">Réinitialiser les filtres</button></div>
+    <span><button class="link" id="copy">Copier mes retours</button><button class="link" id="reset">Réinitialiser les filtres</button></span></div>
   <div class="grid" id="grid"><p class="empty">Chargement des recommandations…</p></div>
 </main>
 <script>
@@ -107,7 +108,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const KEY = 'reco-jeux-v2';
 const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
 const saved = load();
-const st = { q: '', own: '', like: '', price: 50, hours: 120, sort: 'match', genres: [], tab: 'all', favs: [], hidden: [], ...saved };
+const st = { q: '', own: '', like: '', price: 50, hours: 120, sort: 'match', genres: [], tab: 'all', favs: [], hidden: [], dislikes: [], ...saved };
 delete st.favOnly;
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch {} };
 let games = [];
@@ -150,7 +151,8 @@ function card(g) {
         ${g.hours != null ? `<span title="Durée indicative">≈ ${esc(g.hours)} h</span>` : ''}
         ${g.owned ? '<span class="own">Possédé</span>' : g.price != null ? `<span>${esc(eur(Number(g.price)))}</span>` : ''}
         ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">Page Steam</a>` : ''}
-        <button class="hide" data-hide="${esc(g.title)}">${st.hidden.includes(g.title) ? 'Réafficher' : 'Déjà joué, cacher'}</button>
+        <button class="hide" data-list="hidden" data-t="${esc(g.title)}">${st.hidden.includes(g.title) ? 'Plus « déjà joué »' : 'Déjà joué'}</button>
+        <button class="hide" data-list="dislikes" data-t="${esc(g.title)}">${st.dislikes.includes(g.title) ? 'Finalement, pourquoi pas' : 'Pas pour moi'}</button>
       </div>
     </div></article>`;
 }
@@ -160,8 +162,12 @@ function render() {
   $('hoursV').textContent = st.hours >= 120 ? 'toutes' : st.hours + ' h';
   for (const b of $('chips').children) b.setAttribute('aria-pressed', st.genres.includes(b.dataset.g));
   const known = new Set(games.map(g => g.title));
-  const nFav = st.favs.filter(t => known.has(t) && !st.hidden.includes(t)).length, nHid = st.hidden.filter(t => known.has(t)).length;
-  $('tab-all').textContent = `À découvrir (${games.length - nHid})`;
+  const out = t => st.hidden.includes(t) || st.dislikes.includes(t);
+  const nFav = st.favs.filter(t => known.has(t) && !out(t)).length, nHid = st.hidden.filter(t => known.has(t)).length;
+  const nDis = st.dislikes.filter(t => known.has(t) && !st.hidden.includes(t)).length;
+  const nAll = games.filter(g => !out(g.title)).length;
+  $('tab-all').textContent = `À découvrir (${nAll})`;
+  $('tab-dislikes').textContent = `Pas pour moi (${nDis})`;
   $('tab-fav').textContent = `Favoris (${nFav})`;
   $('tab-hidden').textContent = `Déjà joués (${nHid})`;
   for (const b of $('tabs').children) b.setAttribute('aria-selected', b.dataset.tab === st.tab);
@@ -173,14 +179,16 @@ function render() {
     (st.price >= 50 || g.owned || (g.price ?? 0) <= st.price) &&
     (st.hours >= 120 || (g.hours ?? 0) <= st.hours) &&
     st.genres.every(x => (g.genres || []).includes(x)) &&
-    (st.tab === 'hidden' ? st.hidden.includes(g.title) : !st.hidden.includes(g.title) && (st.tab !== 'fav' || st.favs.includes(g.title))));
+    (st.tab === 'hidden' ? st.hidden.includes(g.title) : st.tab === 'dislikes' ? st.dislikes.includes(g.title) && !st.hidden.includes(g.title)
+      : !out(g.title) && (st.tab !== 'fav' || st.favs.includes(g.title))));
   const by = { match: (a, b) => (b.match ?? 0) - (a.match ?? 0), price: (a, b) => (a.price ?? 0) - (b.price ?? 0),
     hours: (a, b) => (a.hours ?? 0) - (b.hours ?? 0), title: (a, b) => a.title.localeCompare(b.title, 'fr') }[st.sort];
   list.sort(by);
-  const pool = st.tab === 'hidden' ? nHid : st.tab === 'fav' ? nFav : games.length - nHid;
+  const pool = { hidden: nHid, dislikes: nDis, fav: nFav, all: nAll }[st.tab] ?? nAll;
   $('count').textContent = `${list.length} jeu${list.length > 1 ? 'x' : ''} sur ${pool}`;
   $('grid').innerHTML = list.length ? list.map(card).join('')
-    : `<p class="empty">${st.tab === 'hidden' && !nHid ? 'Aucun jeu caché. Clique sur « Déjà joué, cacher » sous un jeu pour le ranger ici.'
+    : `<p class="empty">${st.tab === 'hidden' && !nHid ? 'Aucun jeu ici. Clique sur « Déjà joué » sous un jeu pour le ranger ici.'
+      : st.tab === 'dislikes' && !nDis ? 'Aucun jeu ici. Clique sur « Pas pour moi » sous un jeu : il quitte tes propositions et m’aide à les ajuster.'
       : st.tab === 'fav' && !nFav ? 'Aucun favori. Clique sur l’étoile d’un jeu pour l’ajouter.' : 'Aucun jeu ne correspond à ces filtres.'}</p>`;
   save();
 }
@@ -210,7 +218,13 @@ $('chips').addEventListener('click', e => { const b = e.target.closest('.chip');
 $('grid').addEventListener('click', e => { const b = e.target.closest('.fav'); if (!b) return;
   const t = b.dataset.fav; st.favs = st.favs.includes(t) ? st.favs.filter(x => x !== t) : [...st.favs, t]; render(); });
 $('grid').addEventListener('click', e => { const b = e.target.closest('.hide'); if (!b) return;
-  const t = b.dataset.hide; st.hidden = st.hidden.includes(t) ? st.hidden.filter(x => x !== t) : [...st.hidden, t]; render(); });
+  const t = b.dataset.t, k = b.dataset.list; st[k] = st[k].includes(t) ? st[k].filter(x => x !== t) : [...st[k], t]; render(); });
+$('copy').addEventListener('click', () => {
+  const known = new Set(games.map(g => g.title)), f = a => a.filter(t => known.has(t));
+  const txt = `Mes retours sur les recommandations :\n- Pas pour moi : ${f(st.dislikes).join(', ') || 'aucun'}\n- Déjà joués : ${f(st.hidden).join(', ') || 'aucun'}\n- Favoris : ${f(st.favs).join(', ') || 'aucun'}`;
+  const b = $('copy'), done = m => { b.textContent = m; setTimeout(() => b.textContent = 'Copier mes retours', 2000); };
+  try { navigator.clipboard.writeText(txt).then(() => done('Copié, colle-le dans la conversation'), () => done('Copie refusée')); } catch { done('Copie refusée'); }
+});
 const CDN = id => `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}/header.jpg`;
 $('grid').addEventListener('load', e => { if (e.target.tagName === 'IMG') e.target.parentNode.classList.add('img'); }, true);
 $('grid').addEventListener('error', e => { const im = e.target; if (im.tagName !== 'IMG') return;
