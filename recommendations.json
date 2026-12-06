@@ -1,92 +1,24 @@
 {
  "generated": "2026-12-06",
  "sample": false,
- "note": "2e mise à jour selon tes retours du 6 déc. : jeux plus récents, en 3D, moins connus. Prix : API Steam, 6 déc. 2026. Durées : estimations indicatives. Avis : les plus utiles de l'année sur Steam.",
+ "note": "3e mise à jour selon tes retours du 6 déc. : sorties 2025-2026 moins connues. Prix : API Steam, 6 déc. 2026. Durées : estimations indicatives. Avis : les plus utiles de l'année sur Steam.",
  "games": [
   {
-   "title": "Project Wingman",
-   "appid": 895870,
+   "title": "Ore Factory Squad",
+   "appid": 4210580,
    "genres": [
-    "Aviation",
-    "Action",
-    "Arcade"
-   ],
-   "why": "Combat aérien arcade spectaculaire, très proche d'Ace Combat : missions, escadrilles et campagne qui ne lâche pas.",
-   "similar": [
-    "Ace Combat 8",
-    "War Thunder"
-   ],
-   "hours": 15,
-   "price": 24.99,
-   "match": 95
-  },
-  {
-   "title": "Nuclear Option",
-   "appid": 2168680,
-   "genres": [
-    "Aviation",
-    "Simulation",
-    "Combiné"
-   ],
-   "why": "Avions, hélicoptères et véhicules dans une guerre en temps réel, entre l'arcade et la simu : le pont entre War Thunder et Ace Combat.",
-   "similar": [
-    "War Thunder",
-    "Ace Combat 8"
-   ],
-   "hours": 40,
-   "price": 20.49,
-   "match": 94
-  },
-  {
-   "title": "Manor Lords",
-   "appid": 1363080,
-   "genres": [
-    "City builder",
-    "Médiéval",
-    "Stratégie"
-   ],
-   "why": "Village médiéval organique sans grille, saisons et batailles : la suite naturelle de Foundation. En promo (-35 %).",
-   "similar": [
-    "Foundation",
-    "Queen's Domain"
-   ],
-   "hours": 40,
-   "price": 25.99,
-   "match": 93
-  },
-  {
-   "title": "Farthest Frontier",
-   "appid": 1044720,
-   "genres": [
-    "City builder",
-    "Survie",
-    "Médiéval"
-   ],
-   "why": "Colonie de pionniers exigeante : agriculture, hiver, maladies et raids, en 3D réaliste.",
-   "similar": [
-    "Foundation",
-    "RimWorld"
-   ],
-   "hours": 60,
-   "price": 33.99,
-   "match": 89
-  },
-  {
-   "title": "Workers & Resources: Soviet Republic",
-   "appid": 784150,
-   "genres": [
-    "Gestion",
     "Automatisation",
-    "Simulation"
+    "Incrémental",
+    "Coop"
    ],
-   "why": "Gestion d'une république soviétique de A à Z : logistique, chaînes de production, transports. Très profond, et -75 % en ce moment.",
+   "why": "Sorti en juillet 2026 : creuser, remplir des contrats et monter son usine automatisée, seul ou jusqu'à 4. Le mélange de MineMogul et de Satisfactory, dans un style plus réaliste que les sims de business habituelles.",
    "similar": [
-    "Factorio",
-    "Captain of Industry"
+    "MineMogul",
+    "Satisfactory"
    ],
-   "hours": 100,
-   "price": 9.99,
-   "match": 88
+   "hours": 30,
+   "price": 12.99,
+   "match": 95
   },
   {
    "title": "FOUNDRY",
@@ -106,55 +38,105 @@
    "match": 86
   },
   {
-   "title": "Schedule I",
-   "appid": 3164500,
+   "title": "Chipmatic",
+   "appid": 3780950,
    "genres": [
     "Incrémental",
-    "1re personne",
-    "Actif"
+    "Automatisation"
    ],
-   "why": "Business à la 1re personne : produire, livrer, embaucher et automatiser. La boucle « récolter, vendre, améliorer » de MineMogul, en plus actif.",
+   "why": "Sorti en avril 2026 : un robot mineur qui creuse jusqu'au noyau terrestre, avec plans à trouver, recherches et améliorations. En promo (-35 %).",
    "similar": [
     "MineMogul",
-    "Can 'Em All"
+    "Alchemy Factory"
    ],
-   "hours": 30,
-   "price": 19.5,
-   "match": 87
+   "hours": 15,
+   "price": 7.96,
+   "match": 88
   },
   {
-   "title": "Abiotic Factor",
-   "appid": 427410,
+   "title": "Nightwater",
+   "appid": 3983860,
    "genres": [
     "Survie",
-    "FPS",
-    "Coop"
+    "Automatisation"
    ],
-   "why": "Survie et craft coop dans un labo souterrain envahi, avec du vrai combat et de l'exploration. Très bien noté.",
+   "why": "Sorti en septembre 2026 : survie et automatisation, on construit des machines, on s'étend de biome en biome et on traverse les âges jusqu'au phare. -20 % en ce moment.",
    "similar": [
-    "SULFUR",
-    "Witchfire"
+    "Satisfactory",
+    "Alchemy Factory"
    ],
-   "hours": 50,
-   "price": 33.99,
+   "hours": 25,
+   "price": 11.99,
+   "match": 86
+  },
+  {
+   "title": "MISERY",
+   "appid": 2119830,
+   "genres": [
+    "Survie",
+    "Craft",
+    "Post-apo"
+   ],
+   "why": "Survie et construction dans une zone post-soviétique délabrée, en accès anticipé. Dans l'esprit d'Abiotic Factor, en plus sombre.",
+   "similar": [
+    "Abiotic Factor",
+    "SULFUR"
+   ],
+   "hours": 40,
+   "price": 19.95,
    "match": 85
   },
   {
-   "title": "Trepang2",
-   "appid": 1164940,
+   "title": "Gray Zone Warfare",
+   "appid": 2479810,
    "genres": [
     "FPS",
-    "Action",
-    "Actif"
+    "Simu militaire",
+    "Extraction"
    ],
-   "why": "FPS solo nerveux et brutal (ralentis, glissades, combats au corps à corps), court et intense. -80 % en ce moment.",
+   "why": "FPS tactique réaliste en monde ouvert, en accès anticipé : missions PvE et PvP en équipe, pour le côté militaire de War Thunder.",
    "similar": [
-    "Witchfire",
-    "SULFUR"
+    "War Thunder",
+    "Nuclear Option"
    ],
-   "hours": 8,
-   "price": 5.99,
-   "match": 84
+   "hours": 80,
+   "price": 39.99,
+   "match": 82
+  },
+  {
+   "title": "Nova Roma",
+   "appid": 2426530,
+   "genres": [
+    "City builder",
+    "Antiquité",
+    "Gestion"
+   ],
+   "why": "Sorti en janvier 2026 : rebâtir Rome sous la colère des dieux (foudre, catastrophes). Pour l'amateur de Foundation et Manor Lords.",
+   "similar": [
+    "Foundation",
+    "Manor Lords"
+   ],
+   "hours": 40,
+   "price": 29.99,
+   "match": 90
+  },
+  {
+   "title": "Comté de la Fortune",
+   "appid": 3204330,
+   "genres": [
+    "City builder",
+    "Médiéval",
+    "Gestion"
+   ],
+   "why": "Un comté médiéval à gérer sur plusieurs villages reliés entre eux, plutôt qu'une seule ville : la suite logique de Foundation et Manor Lords.",
+   "similar": [
+    "Foundation",
+    "Manor Lords",
+    "Queen's Domain"
+   ],
+   "hours": 40,
+   "price": 24.99,
+   "match": 89
   }
  ]
 }
