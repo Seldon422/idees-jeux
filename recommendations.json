@@ -1,95 +1,8 @@
 {
  "generated": "2026-12-06",
  "sample": false,
- "note": "Tiré de l'analyse de ta bibliothèque (482 entrées, 14 048 h) et de ton goût récent pour les incrémentaux courts et actifs. Prix : API Steam, 6 déc. 2026. Durées : estimations indicatives. Avis : les plus utiles en français sur Steam (extraits), 6 déc. 2026.",
+ "note": "Mise à jour selon tes retours du 6 déc. (19 jeux retirés). Prix : API Steam, 6 déc. 2026. Durées : estimations indicatives. Avis : les plus utiles de l'année sur Steam.",
  "games": [
-  {
-   "title": "A Game About Digging A Hole",
-   "appid": 3244220,
-   "genres": [
-    "Incrémental",
-    "Court",
-    "1re personne",
-    "Actif"
-   ],
-   "why": "Creuser, vendre, améliorer sa pelle, à la 1re personne : la boucle de Can 'Em All en une soirée. Environ 19 000 avis.",
-   "similar": [
-    "Can 'Em All",
-    "MineMogul"
-   ],
-   "hours": 3,
-   "price": 2.49,
-   "match": 97,
-   "reviews": {
-    "pos": {
-     "author": "JeanMiBoulgour",
-     "hours": 6.5,
-     "text": "Récolter les KAYOU > Vendre les KAYOU > Acheter plus grosse pelle > Devenir ROI DES KAYOU",
-     "lang": "french",
-     "url": "https://steamcommunity.com/id/JeanMiBoulgour/recommended/3244220/"
-    }
-   }
-  },
-  {
-   "title": "Nodebuster",
-   "appid": 3107330,
-   "genres": [
-    "Incrémental",
-    "Court",
-    "Actif"
-   ],
-   "why": "Incrémental court et nerveux, où chaque run débloque de nouvelles améliorations. Environ 14 000 avis.",
-   "similar": [
-    "Can 'Em All",
-    "One Million Coins"
-   ],
-   "hours": 5,
-   "price": 2.99,
-   "match": 95,
-   "reviews": {
-    "pos": {
-     "author": "Tonoplas909",
-     "hours": 4.1,
-     "text": "Bought it for 2€, finished it tonight. Great little game to relax and not think of anything ! Definetly would recommend,…",
-     "lang": "english",
-     "url": "https://steamcommunity.com/id/tonoplas909/recommended/3107330/"
-    },
-    "neg": {
-     "author": "Fire36",
-     "hours": 6.0,
-     "text": "Ce jeu est plein de potentiel, malheureusement il ne mène nulle part.",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561198118331448/recommended/3107330/"
-    }
-   }
-  },
-  {
-   "title": "Shelldiver",
-   "appid": 3862670,
-   "genres": [
-    "Incrémental",
-    "Court",
-    "Exploration",
-    "Actif"
-   ],
-   "why": "Plongée, pêche et arbre de compétences : une boucle « récolter, vendre, améliorer » d'environ 3 h.",
-   "similar": [
-    "Can 'Em All",
-    "MineMogul"
-   ],
-   "hours": 3,
-   "price": 4.99,
-   "match": 92,
-   "reviews": {
-    "pos": {
-     "author": "Catif",
-     "hours": 3.1,
-     "text": "What a nice game !",
-     "lang": "english",
-     "url": "https://steamcommunity.com/id/Catif9/recommended/3862670/"
-    }
-   }
-  },
   {
    "title": "Dome Keeper",
    "appid": 1637320,
@@ -106,39 +19,6 @@
    "hours": 15,
    "price": 17.99,
    "match": 93
-  },
-  {
-   "title": "Oxygen Not Included",
-   "appid": 457140,
-   "genres": [
-    "Gestion",
-    "Colonie",
-    "Automatisation"
-   ],
-   "why": "Colonie sous terre avec gestion fine des ressources, de l'air et des machines : le croisement de RimWorld et de Factorio. 97 % d'avis positifs sur environ 144 000.",
-   "similar": [
-    "RimWorld",
-    "Factorio"
-   ],
-   "hours": 100,
-   "price": 22.99,
-   "match": 96,
-   "reviews": {
-    "pos": {
-     "author": "Debra",
-     "hours": 2164.9,
-     "text": "Bon bien je crois qu'après 1000 heures de jeu, je me dois de faire un petit review de ce bijou!",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561197982269343/recommended/457140/"
-    },
-    "neg": {
-     "author": "wild",
-     "hours": 92.3,
-     "text": "Après 80 heures de jeu, je laisse tomber.",
-     "lang": "french",
-     "url": "https://steamcommunity.com/id/wilddog22/recommended/457140/"
-    }
-   }
   },
   {
    "title": "Slay the Spire 2",
@@ -168,102 +48,6 @@
    }
   },
   {
-   "title": "ARC Raiders",
-   "appid": 1808500,
-   "genres": [
-    "FPS",
-    "Extraction",
-    "PvPvE"
-   ],
-   "why": "Shooter d'extraction PvPvE contre des machines et d'autres joueurs, entre la tension de Hunt et la coop de Helldivers 2.",
-   "similar": [
-    "PUBG",
-    "Hunt: Showdown",
-    "Helldivers 2"
-   ],
-   "hours": 60,
-   "price": 39.99,
-   "match": 90,
-   "reviews": {
-    "pos": {
-     "author": "Karmack",
-     "hours": 6.0,
-     "text": "Salut, De nature je suis, ce que les formats appellent: un joueur PVE, un peu de pvp mais en fair play, sur Scum et…",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561198106547456/recommended/1808500/"
-    },
-    "neg": {
-     "author": "Khreed",
-     "hours": 138.3,
-     "text": "Probablement à la fois le meilleur et le pire jeu de l'année.",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561197996949313/recommended/1808500/"
-    }
-   }
-  },
-  {
-   "title": "Squad",
-   "appid": 393380,
-   "genres": [
-    "Simu militaire",
-    "FPS",
-    "Équipe"
-   ],
-   "why": "Simulation militaire en grandes équipes, véhicules et logistique : le prolongement naturel de War Thunder, Hell Let Loose et Arma 3. 81 % positif sur environ 246 000 avis.",
-   "similar": [
-    "War Thunder",
-    "Hell Let Loose",
-    "Arma 3"
-   ],
-   "hours": 100,
-   "price": 16.99,
-   "match": 88,
-   "reviews": {
-    "pos": {
-     "author": "Peb!u",
-     "hours": 989.2,
-     "text": "Je crois que c'est le seul jeu ou tu joues avec des randoms et tu tiens à eux!",
-     "lang": "french",
-     "url": "https://steamcommunity.com/id/PepinLand/recommended/393380/"
-    }
-   }
-  },
-  {
-   "title": "Clair Obscur: Expedition 33",
-   "appid": 1903340,
-   "genres": [
-    "RPG",
-    "Narratif",
-    "Tour par tour"
-   ],
-   "why": "RPG narratif très bien noté (Metacritic 91), combats au tour par tour avec esquives en temps réel. Pour le joueur de The Witcher 3 et DOS2.",
-   "similar": [
-    "The Witcher 3",
-    "Divinity: Original Sin 2"
-   ],
-   "hours": 40,
-   "price": 47.99,
-   "match": 86
-  },
-  {
-   "title": "Pathfinder: Wrath of the Righteous – Enhanced Edition",
-   "appid": 1184370,
-   "genres": [
-    "CRPG",
-    "Tactique",
-    "RPG"
-   ],
-   "why": "CRPG massif et profond, dans la lignée de Baldur's Gate 3, DOS2 et Rogue Trader. Souvent en promo autour de 10 €.",
-   "similar": [
-    "Baldur's Gate 3",
-    "Divinity: Original Sin 2",
-    "Rogue Trader"
-   ],
-   "hours": 90,
-   "price": 19.99,
-   "match": 84
-  },
-  {
    "title": "Roboquest",
    "appid": 692890,
    "genres": [
@@ -286,159 +70,6 @@
      "text": "Pas mal non ? C'est français.",
      "lang": "french",
      "url": "https://steamcommunity.com/id/angious_/recommended/692890/"
-    }
-   }
-  },
-  {
-   "title": "Subnautica 2",
-   "appid": 1962700,
-   "genres": [
-    "Survie",
-    "Craft",
-    "Exploration"
-   ],
-   "why": "Survie et exploration sous-marine, en accès anticipé. Commence par Subnautica 1, que tu possèdes déjà.",
-   "similar": [
-    "Subnautica"
-   ],
-   "hours": 25,
-   "price": 29.99,
-   "match": 78,
-   "reviews": {
-    "pos": {
-     "author": "Onitsar",
-     "hours": 6.0,
-     "text": "J’ai lancé Subnautica 2 pour “faire une petite exploration tranquille”.",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561198135844481/recommended/1962700/"
-    }
-   }
-  },
-  {
-   "title": "Subnautica",
-   "appid": 264710,
-   "owned": true,
-   "played": 0.4,
-   "genres": [
-    "Survie",
-    "Craft",
-    "Exploration"
-   ],
-   "why": "Référence de la survie-exploration, à peine lancée. Idéal avant Subnautica 2.",
-   "similar": [],
-   "hours": 40,
-   "reviews": {
-    "pos": {
-     "author": "Celine",
-     "hours": 104.9,
-     "text": "Avant tout: Voici un jeu qui m'a fait rêver durant sa dernière version Early sur laquelle j'ai commencée à y jouer.…",
-     "lang": "french",
-     "url": "https://steamcommunity.com/id/sinaiata/recommended/264710/"
-    }
-   }
-  },
-  {
-   "title": "Lies of P",
-   "appid": 1627720,
-   "owned": true,
-   "played": 0.5,
-   "genres": [
-    "Soulslike",
-    "Action-RPG"
-   ],
-   "why": "Soulslike exigeant et très soigné, pour prolonger Elden Ring.",
-   "similar": [
-    "Elden Ring"
-   ],
-   "hours": 35,
-   "reviews": {
-    "pos": {
-     "author": "LonkNico",
-     "hours": 24.6,
-     "text": "Normal day in France",
-     "lang": "english",
-     "url": "https://steamcommunity.com/profiles/76561198292996463/recommended/1627720/"
-    }
-   }
-  },
-  {
-   "title": "Hearts of Iron IV",
-   "appid": 394360,
-   "owned": true,
-   "played": 0.3,
-   "genres": [
-    "Grande stratégie",
-    "Seconde Guerre mondiale"
-   ],
-   "why": "Grande stratégie de la Seconde Guerre mondiale, disponible en partage familial. Pour le fan de Stellaris et de War Thunder.",
-   "similar": [
-    "Stellaris",
-    "War Thunder"
-   ],
-   "hours": 100,
-   "reviews": {
-    "pos": {
-     "author": "Leif",
-     "hours": 360.5,
-     "text": "Je suis un nouveau venu sur la série, j'ai donc un oeil neuf sur le jeu, sans comparaison aux précédents opus.",
-     "lang": "french",
-     "url": "https://steamcommunity.com/id/leifz/recommended/394360/"
-    }
-   }
-  },
-  {
-   "title": "Total War: WARHAMMER III",
-   "appid": 1142710,
-   "owned": true,
-   "played": 1.5,
-   "genres": [
-    "Grande stratégie",
-    "RTS"
-   ],
-   "why": "Campagne au tour par tour et grandes batailles en temps réel : de quoi remplir le créneau 4X / RTS.",
-   "similar": [
-    "Stellaris"
-   ],
-   "hours": 100,
-   "reviews": {
-    "pos": {
-     "author": "lelezzard",
-     "hours": 686.5,
-     "text": "Gloire à l'omnifion !",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561197961958942/recommended/1142710/"
-    },
-    "neg": {
-     "author": "ManquedeBol",
-     "hours": 990.3,
-     "text": "J'ai toujours été un grand fan de la franchise Total war (de TW medieval 2 à Rome 2).",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561198005598651/recommended/1142710/"
-    }
-   }
-  },
-  {
-   "title": "Kenshi",
-   "appid": 233860,
-   "owned": true,
-   "played": 2.5,
-   "genres": [
-    "Colonie",
-    "Survie",
-    "RPG"
-   ],
-   "why": "Monde ouvert rude où l'on finit par bâtir sa propre colonie, très proche de l'esprit RimWorld.",
-   "similar": [
-    "RimWorld"
-   ],
-   "hours": 80,
-   "reviews": {
-    "pos": {
-     "author": "Messina13 - TWITCH",
-     "hours": 242.0,
-     "text": "Je suis sortie de la ville, j'ai voulu demander mon chemin à un groupe de gens dans le désert…",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561198062489749/recommended/233860/"
     }
    }
   },
@@ -474,109 +105,155 @@
    }
   },
   {
-   "title": "Frostpunk 2",
-   "appid": 1601580,
-   "owned": true,
-   "played": 4.9,
+   "title": "Gunfire Reborn",
+   "appid": 1217060,
    "genres": [
-    "Gestion",
-    "City builder"
+    "FPS",
+    "Roguelite",
+    "Coop"
    ],
-   "why": "City builder de survie avec choix politiques, dans la veine de tes jeux de gestion récents.",
+   "why": "FPS roguelite au tir précis : armes, talents et parchemins à combiner à chaque run, seul ou à quatre. La suite logique de Roboquest.",
+   "similar": [
+    "Roboquest",
+    "Witchfire",
+    "SULFUR"
+   ],
+   "hours": 30,
+   "price": 16.79,
+   "match": 95
+  },
+  {
+   "title": "ULTRAKILL",
+   "appid": 1229490,
+   "genres": [
+    "FPS",
+    "Action",
+    "Actif"
+   ],
+   "why": "FPS ultra-nerveux noté au style : mouvement, parades et combos en permanence. Pour le côté très actif que tu recherches.",
+   "similar": [
+    "Roboquest",
+    "Witchfire"
+   ],
+   "hours": 25,
+   "price": 21.49,
+   "match": 92
+  },
+  {
+   "title": "MULLET MADJACK",
+   "appid": 2111190,
+   "genres": [
+    "FPS",
+    "Roguelite",
+    "Actif"
+   ],
+   "why": "FPS roguelite frénétique où chaque salle se joue en quelques secondes, avec des améliorations à chaque étage.",
+   "similar": [
+    "Roboquest",
+    "SULFUR"
+   ],
+   "hours": 12,
+   "price": 19.95,
+   "match": 90
+  },
+  {
+   "title": "Deep Rock Galactic",
+   "appid": 548430,
+   "genres": [
+    "FPS",
+    "Coop",
+    "Extraction"
+   ],
+   "why": "Shooter coop PvE de mineurs nains : creuser, récolter et tenir face aux vagues. Très en promo en ce moment (-70 %).",
+   "similar": [
+    "Helldivers 2",
+    "SULFUR"
+   ],
+   "hours": 80,
+   "price": 8.99,
+   "match": 89
+  },
+  {
+   "title": "Satisfactory",
+   "appid": 526870,
+   "genres": [
+    "Automatisation",
+    "Gestion",
+    "1re personne"
+   ],
+   "why": "Usines géantes à construire à la 1re personne : l'automatisation de Factorio, en exploration 3D. En promo (-30 %).",
+   "similar": [
+    "Factorio",
+    "Captain of Industry"
+   ],
+   "hours": 120,
+   "price": 27.29,
+   "match": 91
+  },
+  {
+   "title": "Dyson Sphere Program",
+   "appid": 1366540,
+   "genres": [
+    "Automatisation",
+    "Gestion",
+    "Espace"
+   ],
+   "why": "Automatisation à l'échelle d'une galaxie : chaînes de production entre planètes jusqu'à la sphère de Dyson.",
+   "similar": [
+    "Factorio"
+   ],
+   "hours": 80,
+   "price": 13.43,
+   "match": 88
+  },
+  {
+   "title": "shapez 2",
+   "appid": 2162800,
+   "genres": [
+    "Automatisation",
+    "Puzzle"
+   ],
+   "why": "Automatisation pure, sans combat : des lignes de production de formes de plus en plus folles. -50 % en ce moment.",
+   "similar": [
+    "Factorio"
+   ],
+   "hours": 40,
+   "price": 14.49,
+   "match": 84
+  },
+  {
+   "title": "Timberborn",
+   "appid": 1062090,
+   "genres": [
+    "City builder",
+    "Colonie",
+    "Gestion"
+   ],
+   "why": "Colonie de castors qui gère l'eau, les barrages et les sécheresses : gestion fine dans l'esprit de Foundation et RimWorld.",
    "similar": [
     "Foundation",
     "RimWorld"
    ],
-   "hours": 25
-  },
-  {
-   "title": "Rising Storm 2: Vietnam",
-   "appid": 418460,
-   "owned": true,
-   "played": 0,
-   "genres": [
-    "FPS",
-    "Simu militaire"
-   ],
-   "why": "FPS militaire en grandes équipes, jamais lancé, entre CoD MW2 et Hell Let Loose.",
-   "similar": [
-    "Call of Duty: Modern Warfare 2",
-    "Hell Let Loose"
-   ],
    "hours": 50,
-   "reviews": {
-    "pos": {
-     "author": "Smithfield",
-     "hours": 53.4,
-     "text": "Avec Rising Storm 2, Tripwire s'écarte de sa ligne classique pour voguer vers... quelque chose qui souhaite…",
-     "lang": "french",
-     "url": "https://steamcommunity.com/id/smithfield/recommended/418460/"
-    }
-   }
+   "price": 23.79,
+   "match": 86
   },
   {
-   "title": "Sleeping Dogs: Definitive Edition",
-   "appid": 307690,
-   "owned": true,
-   "played": 0,
+   "title": "Against the Storm",
+   "appid": 1336490,
    "genres": [
-    "Action",
-    "Monde ouvert"
+    "City builder",
+    "Roguelite",
+    "Gestion"
    ],
-   "why": "Action en monde ouvert à Hong Kong, courte et jamais lancée.",
-   "similar": [],
-   "hours": 25,
-   "reviews": {
-    "pos": {
-     "author": "Krideλ",
-     "hours": 34.6,
-     "text": "Alors, Sleeping Dogs...",
-     "lang": "french",
-     "url": "https://steamcommunity.com/id/kridel/recommended/307690/"
-    }
-   }
-  },
-  {
-   "title": "Once Human",
-   "appid": 2139460,
-   "owned": true,
-   "played": 0,
-   "genres": [
-    "Survie",
-    "Craft",
-    "MMO"
+   "why": "City builder en parties courtes : chaque colonie est une run, avec une progression entre elles. Gestion et roguelite réunis.",
+   "similar": [
+    "Foundation",
+    "RimWorld"
    ],
-   "why": "Survie-craft en monde partagé, gratuit et jamais lancé.",
-   "similar": [],
    "hours": 60,
-   "reviews": {
-    "pos": {
-     "author": "Merry",
-     "hours": 227.6,
-     "text": "Pour un jeu gratuit et sans Pay to Win, le jeu surpasse toutes mes attentes.",
-     "lang": "french",
-     "url": "https://steamcommunity.com/id/Baoguan/recommended/2139460/"
-    },
-    "neg": {
-     "author": "Naoned1943",
-     "hours": 6.6,
-     "text": "Dommage, c'est un bon jeu mais l'installation de deux petits logiciels sans le dire explicitement ne fait pas plaisir.",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561198271815193/recommended/2139460/"
-    }
-   }
-  },
-  {
-   "title": "Outlast 2",
-   "appid": 414700,
-   "owned": true,
-   "played": 0,
-   "genres": [
-    "Horreur"
-   ],
-   "why": "Horreur courte et intense, jamais lancée : pour une soirée.",
-   "similar": [],
-   "hours": 8
+   "price": 29.99,
+   "match": 87
   }
  ]
 }
