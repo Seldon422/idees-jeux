@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-06",
  "sample": false,
- "note": "Tiré de l'analyse de ta bibliothèque (482 entrées, 14 048 h) et de ton goût récent pour les incrémentaux courts. Prix : API Steam, 6 déc. 2026. Durées : estimations indicatives.",
+ "note": "Tiré de l'analyse de ta bibliothèque (482 entrées, 14 048 h) et de ton goût récent pour les incrémentaux courts. Prix : API Steam, 6 déc. 2026. Durées : estimations indicatives. Avis : les plus utiles en français sur Steam (extraits), 6 déc. 2026.",
  "games": [
   {
    "title": "A Game About Digging A Hole",
@@ -18,7 +18,16 @@
    ],
    "hours": 3,
    "price": 2.49,
-   "match": 97
+   "match": 97,
+   "reviews": {
+    "pos": {
+     "author": "JeanMiBoulgour",
+     "hours": 6.5,
+     "text": "Récolter les KAYOU > Vendre les KAYOU > Acheter plus grosse pelle > Devenir ROI DES KAYOU",
+     "lang": "french",
+     "url": "https://steamcommunity.com/id/JeanMiBoulgour/recommended/3244220/"
+    }
+   }
   },
   {
    "title": "Nodebuster",
@@ -34,7 +43,23 @@
    ],
    "hours": 5,
    "price": 2.99,
-   "match": 95
+   "match": 95,
+   "reviews": {
+    "pos": {
+     "author": "Tonoplas909",
+     "hours": 4.1,
+     "text": "Bought it for 2€, finished it tonight. Great little game to relax and not think of anything ! Definetly would recommend,…",
+     "lang": "english",
+     "url": "https://steamcommunity.com/id/tonoplas909/recommended/3107330/"
+    },
+    "neg": {
+     "author": "Fire36",
+     "hours": 6.0,
+     "text": "Ce jeu est plein de potentiel, malheureusement il ne mène nulle part.",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561198118331448/recommended/3107330/"
+    }
+   }
   },
   {
    "title": "(the) Gnorp Apologue",
@@ -49,7 +74,23 @@
    ],
    "hours": 11,
    "price": 5.69,
-   "match": 94
+   "match": 94,
+   "reviews": {
+    "pos": {
+     "author": "Wiinex",
+     "hours": 18.3,
+     "text": "Un jeu extrêmement addictif, complété à 100% en seulement 11 heures!",
+     "lang": "french",
+     "url": "https://steamcommunity.com/id/WinexCS/recommended/1473350/"
+    },
+    "neg": {
+     "author": "Poki",
+     "hours": 11.5,
+     "text": "Super lent, pas satisfaisant. J'suis ptre passée à côté de quelque chose, je sais pas.",
+     "lang": "french",
+     "url": "https://steamcommunity.com/id/pokicat/recommended/1473350/"
+    }
+   }
   },
   {
    "title": "Shelldiver",
@@ -66,7 +107,16 @@
    ],
    "hours": 3,
    "price": 4.99,
-   "match": 92
+   "match": 92,
+   "reviews": {
+    "pos": {
+     "author": "Catif",
+     "hours": 3.1,
+     "text": "What a nice game !",
+     "lang": "english",
+     "url": "https://steamcommunity.com/id/Catif9/recommended/3862670/"
+    }
+   }
   },
   {
    "title": "Trainatic",
@@ -82,7 +132,16 @@
    ],
    "hours": 4,
    "price": 5.89,
-   "match": 91
+   "match": 91,
+   "reviews": {
+    "pos": {
+     "author": "olliz",
+     "hours": 8.5,
+     "text": "Voir ce train grandir petit à petit, l’accompagner à travers des environnements variés jusqu’à ce qu’il prenne son…",
+     "lang": "french",
+     "url": "https://steamcommunity.com/id/justolliz/recommended/3208560/"
+    }
+   }
   },
   {
    "title": "Tower Wizard",
@@ -99,7 +158,23 @@
    ],
    "hours": 12,
    "price": 2.99,
-   "match": 89
+   "match": 89,
+   "reviews": {
+    "pos": {
+     "author": "Falafel glucksman",
+     "hours": 6.5,
+     "text": "Y'a les mauvais jeux incrémentaux : t'es là tu clique un peu les chiffres ils augmentent et puis voilà quoi",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561198057629170/recommended/3372980/"
+    },
+    "neg": {
+     "author": "Phitrapy",
+     "hours": 20.2,
+     "text": "Le jeu vaut son prix, mais vaut-il votre temps?",
+     "lang": "french",
+     "url": "https://steamcommunity.com/id/Phitrapy/recommended/3372980/"
+    }
+   }
   },
   {
    "title": "Ballionaire",
@@ -115,7 +190,23 @@
    ],
    "hours": 15,
    "price": 12.34,
-   "match": 88
+   "match": 88,
+   "reviews": {
+    "pos": {
+     "author": "Cammy",
+     "hours": 11.9,
+     "text": "Un Pachinko / roguelike sauce Balatro bien foutu, fun, addictif, et plutôt bien paramétrable.",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561198113862025/recommended/2667120/"
+    },
+    "neg": {
+     "author": "Diklo",
+     "hours": 3.9,
+     "text": "Au départ, ça à l'air sympa comme ça...même que c'est hyper addictif, pis ça fait boiiiing, bong, SCHPRLOTCH…",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561198052969530/recommended/2667120/"
+    }
+   }
   },
   {
    "title": "Oxygen Not Included",
@@ -132,7 +223,23 @@
    ],
    "hours": 100,
    "price": 22.99,
-   "match": 96
+   "match": 96,
+   "reviews": {
+    "pos": {
+     "author": "Debra",
+     "hours": 2164.9,
+     "text": "Bon bien je crois qu'après 1000 heures de jeu, je me dois de faire un petit review de ce bijou!",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561197982269343/recommended/457140/"
+    },
+    "neg": {
+     "author": "wild",
+     "hours": 92.3,
+     "text": "Après 80 heures de jeu, je laisse tomber.",
+     "lang": "french",
+     "url": "https://steamcommunity.com/id/wilddog22/recommended/457140/"
+    }
+   }
   },
   {
    "title": "Slay the Spire 2",
@@ -150,7 +257,16 @@
    ],
    "hours": 40,
    "price": 22.99,
-   "match": 93
+   "match": 93,
+   "reviews": {
+    "pos": {
+     "author": "master_elite_EZ",
+     "hours": 630.6,
+     "text": "En tant que joueur expérimenté de Slay the Spire 1, quelques remarques :",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561198067609196/recommended/2868840/"
+    }
+   }
   },
   {
    "title": "ARC Raiders",
@@ -168,7 +284,23 @@
    ],
    "hours": 60,
    "price": 39.99,
-   "match": 90
+   "match": 90,
+   "reviews": {
+    "pos": {
+     "author": "Karmack",
+     "hours": 6.0,
+     "text": "Salut, De nature je suis, ce que les formats appellent: un joueur PVE, un peu de pvp mais en fair play, sur Scum et…",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561198106547456/recommended/1808500/"
+    },
+    "neg": {
+     "author": "Khreed",
+     "hours": 138.3,
+     "text": "Probablement à la fois le meilleur et le pire jeu de l'année.",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561197996949313/recommended/1808500/"
+    }
+   }
   },
   {
    "title": "Squad",
@@ -186,7 +318,16 @@
    ],
    "hours": 100,
    "price": 16.99,
-   "match": 88
+   "match": 88,
+   "reviews": {
+    "pos": {
+     "author": "Peb!u",
+     "hours": 989.2,
+     "text": "Je crois que c'est le seul jeu ou tu joues avec des randoms et tu tiens à eux!",
+     "lang": "french",
+     "url": "https://steamcommunity.com/id/PepinLand/recommended/393380/"
+    }
+   }
   },
   {
    "title": "Clair Obscur: Expedition 33",
@@ -238,7 +379,16 @@
    ],
    "hours": 20,
    "price": 24.99,
-   "match": 82
+   "match": 82,
+   "reviews": {
+    "pos": {
+     "author": "Angious_",
+     "hours": 22.2,
+     "text": "Pas mal non ? C'est français.",
+     "lang": "french",
+     "url": "https://steamcommunity.com/id/angious_/recommended/692890/"
+    }
+   }
   },
   {
    "title": "Subnautica 2",
@@ -254,7 +404,16 @@
    ],
    "hours": 25,
    "price": 29.99,
-   "match": 78
+   "match": 78,
+   "reviews": {
+    "pos": {
+     "author": "Onitsar",
+     "hours": 6.0,
+     "text": "J’ai lancé Subnautica 2 pour “faire une petite exploration tranquille”.",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561198135844481/recommended/1962700/"
+    }
+   }
   },
   {
    "title": "Subnautica",
@@ -268,7 +427,16 @@
    ],
    "why": "Référence de la survie-exploration, à peine lancée. Idéal avant Subnautica 2.",
    "similar": [],
-   "hours": 40
+   "hours": 40,
+   "reviews": {
+    "pos": {
+     "author": "Celine",
+     "hours": 104.9,
+     "text": "Avant tout: Voici un jeu qui m'a fait rêver durant sa dernière version Early sur laquelle j'ai commencée à y jouer.…",
+     "lang": "french",
+     "url": "https://steamcommunity.com/id/sinaiata/recommended/264710/"
+    }
+   }
   },
   {
    "title": "Lies of P",
@@ -283,7 +451,16 @@
    "similar": [
     "Elden Ring"
    ],
-   "hours": 35
+   "hours": 35,
+   "reviews": {
+    "pos": {
+     "author": "LonkNico",
+     "hours": 24.6,
+     "text": "Normal day in France",
+     "lang": "english",
+     "url": "https://steamcommunity.com/profiles/76561198292996463/recommended/1627720/"
+    }
+   }
   },
   {
    "title": "Hearts of Iron IV",
@@ -299,7 +476,16 @@
     "Stellaris",
     "War Thunder"
    ],
-   "hours": 100
+   "hours": 100,
+   "reviews": {
+    "pos": {
+     "author": "Leif",
+     "hours": 360.5,
+     "text": "Je suis un nouveau venu sur la série, j'ai donc un oeil neuf sur le jeu, sans comparaison aux précédents opus.",
+     "lang": "french",
+     "url": "https://steamcommunity.com/id/leifz/recommended/394360/"
+    }
+   }
   },
   {
    "title": "Total War: WARHAMMER III",
@@ -314,7 +500,23 @@
    "similar": [
     "Stellaris"
    ],
-   "hours": 100
+   "hours": 100,
+   "reviews": {
+    "pos": {
+     "author": "lelezzard",
+     "hours": 686.5,
+     "text": "Gloire à l'omnifion !",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561197961958942/recommended/1142710/"
+    },
+    "neg": {
+     "author": "ManquedeBol",
+     "hours": 990.3,
+     "text": "J'ai toujours été un grand fan de la franchise Total war (de TW medieval 2 à Rome 2).",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561198005598651/recommended/1142710/"
+    }
+   }
   },
   {
    "title": "Kenshi",
@@ -330,7 +532,16 @@
    "similar": [
     "RimWorld"
    ],
-   "hours": 80
+   "hours": 80,
+   "reviews": {
+    "pos": {
+     "author": "Messina13 - TWITCH",
+     "hours": 242.0,
+     "text": "Je suis sortie de la ville, j'ai voulu demander mon chemin à un groupe de gens dans le désert…",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561198062489749/recommended/233860/"
+    }
+   }
   },
   {
    "title": "Captain of Industry",
@@ -345,7 +556,23 @@
    "similar": [
     "Factorio"
    ],
-   "hours": 80
+   "hours": 80,
+   "reviews": {
+    "pos": {
+     "author": "Cedbarbarian",
+     "hours": 71.3,
+     "text": "Première fois que je mets un commentaire sur Steam.",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561198065861841/recommended/1594320/"
+    },
+    "neg": {
+     "author": "Maarv20",
+     "hours": 370.2,
+     "text": "il faut un dlc pour pouvoir transporter les matériaux en fusions , chose qui est pas normal…",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561198011909014/recommended/1594320/"
+    }
+   }
   },
   {
    "title": "Frostpunk 2",
@@ -377,7 +604,16 @@
     "Call of Duty: Modern Warfare 2",
     "Hell Let Loose"
    ],
-   "hours": 50
+   "hours": 50,
+   "reviews": {
+    "pos": {
+     "author": "Smithfield",
+     "hours": 53.4,
+     "text": "Avec Rising Storm 2, Tripwire s'écarte de sa ligne classique pour voguer vers... quelque chose qui souhaite…",
+     "lang": "french",
+     "url": "https://steamcommunity.com/id/smithfield/recommended/418460/"
+    }
+   }
   },
   {
    "title": "Sleeping Dogs: Definitive Edition",
@@ -390,7 +626,16 @@
    ],
    "why": "Action en monde ouvert à Hong Kong, courte et jamais lancée.",
    "similar": [],
-   "hours": 25
+   "hours": 25,
+   "reviews": {
+    "pos": {
+     "author": "Krideλ",
+     "hours": 34.6,
+     "text": "Alors, Sleeping Dogs...",
+     "lang": "french",
+     "url": "https://steamcommunity.com/id/kridel/recommended/307690/"
+    }
+   }
   },
   {
    "title": "Once Human",
@@ -404,7 +649,23 @@
    ],
    "why": "Survie-craft en monde partagé, gratuit et jamais lancé.",
    "similar": [],
-   "hours": 60
+   "hours": 60,
+   "reviews": {
+    "pos": {
+     "author": "Merry",
+     "hours": 227.6,
+     "text": "Pour un jeu gratuit et sans Pay to Win, le jeu surpasse toutes mes attentes.",
+     "lang": "french",
+     "url": "https://steamcommunity.com/id/Baoguan/recommended/2139460/"
+    },
+    "neg": {
+     "author": "Naoned1943",
+     "hours": 6.6,
+     "text": "Dommage, c'est un bon jeu mais l'installation de deux petits logiciels sans le dire explicitement ne fait pas plaisir.",
+     "lang": "french",
+     "url": "https://steamcommunity.com/profiles/76561198271815193/recommended/2139460/"
+    }
+   }
   },
   {
    "title": "Outlast 2",

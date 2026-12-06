@@ -55,6 +55,14 @@ input[type=range]{width:100%;height:44px;accent-color:var(--steel)}
 .foot a{margin-left:auto;color:var(--red);font-weight:600;text-decoration:none;min-height:44px;display:flex;align-items:center}
 .foot a:hover{text-decoration:underline}
 .own{color:var(--steel);font-weight:600}
+.revs{display:grid;gap:8px}
+.rev{margin:0;padding:8px 10px;border-radius:8px;font-size:14px;line-height:1.45;border-left:3px solid}
+.rev.pos{border-color:#2f8f5b;background:light-dark(#eef7f1,#16241c)}.rev.neg{border-color:var(--red);background:light-dark(#fbeeee,#2a1819)}
+.rev p{margin:0;overflow-wrap:anywhere}
+.rev.none{border:0;padding:0;font-size:13px;color:var(--mute)}.rev.none a{color:var(--steel)}
+.rev small{display:flex;flex-wrap:wrap;gap:4px 10px;margin-bottom:4px;color:var(--mute);font-size:13px}
+.rev small b{color:var(--ink);font-weight:600}
+.more{display:inline-block;margin-top:4px;color:var(--steel);font-size:13px;font-weight:600;text-decoration:none}.more:hover{text-decoration:underline}
 .tabs{display:flex;gap:4px;margin-top:18px;border-bottom:2px solid var(--line);overflow-x:auto}
 .tabs button{flex:none;min-height:44px;padding:0 16px;border:0;background:none;cursor:pointer;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;margin-bottom:-2px}
 .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
@@ -106,6 +114,18 @@ let games = [];
 
 const eur = n => n === 0 ? 'Gratuit' : n.toLocaleString('fr-FR', { style: 'currency', currency: 'EUR' });
 const sims = g => [].concat(g.similar || []).filter(Boolean);
+function rev(r, kind, g) {
+  const lab = kind === 'pos' ? 'Avis positif le plus utile' : 'Avis négatif le plus utile';
+  if (!r || !r.text) return kind === 'neg' && g.reviews.pos ? `<p class="rev none">Aucun avis négatif parmi les plus utiles.</p>` : '';
+  const meta = [`<b>${lab}</b>`, r.author ? esc(r.author) : '', r.hours ? `${esc(Math.round(r.hours).toLocaleString('fr-FR'))} h de jeu` : '',
+    r.lang && r.lang !== 'french' ? 'en anglais' : ''].filter(Boolean).join(' · ');
+  return `<blockquote class="rev ${kind}"><small>${meta}</small><p>« ${esc(r.text)} »</p>${r.url ? `<a class="more" href="${esc(r.url)}" target="_blank" rel="noopener">Lire l’avis complet</a>` : ''}</blockquote>`;
+}
+const revs = g => {
+  const id = Number(g.appid);
+  if (g.reviews && (g.reviews.pos || g.reviews.neg)) return `<div class="revs">${rev(g.reviews.pos, 'pos', g)}${rev(g.reviews.neg, 'neg', g)}</div>`;
+  return id ? `<p class="rev none">Avis visibles seulement en étant connecté (contenu pour adultes) : <a href="https://steamcommunity.com/app/${id}/reviews/?browsefilter=toprated" target="_blank" rel="noopener">voir sur Steam</a>.</p>` : '';
+};
 const hue = s => { let h = 0; for (const c of s) h = (h * 31 + c.codePointAt(0)) % 360; return h; };
 const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>';
 
@@ -123,6 +143,7 @@ function card(g) {
     <div class="body">
       <div class="tags">${(g.genres || []).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
       <p class="why">${esc(g.why)}</p>
+      ${revs(g)}
       ${sims(g).length ? `<p class="like">Parce que tu as aimé ${sims(g).map(x => `<strong>${esc(x)}</strong>`).join(', ')}</p>` : ''}
       ${g.owned ? `<p class="like">Déjà dans ta bibliothèque : ${g.played ? esc(String(g.played).replace('.', ',')) + ' h jouée' + (g.played >= 2 ? 's' : '') : 'jamais lancé'}</p>` : ''}
       <div class="foot">
