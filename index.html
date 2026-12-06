@@ -48,15 +48,20 @@ input[type=range]{width:100%;height:44px;accent-color:var(--steel)}
 .tag{font-size:13px;border:1px solid var(--line);border-radius:5px;padding:1px 7px;color:var(--mute)}
 .why{margin:0}
 .like{margin:0;font-size:15px;color:var(--mute)}.like strong{color:var(--ink)}
-.foot{margin-top:auto;display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);padding-top:10px;font-size:15px}
+.foot{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;border-top:1px solid var(--line);padding-top:10px;font-size:15px}
 .foot span{white-space:nowrap}
 .foot a{margin-left:auto;color:var(--red);font-weight:600;text-decoration:none;min-height:44px;display:flex;align-items:center}
 .foot a:hover{text-decoration:underline}
 .own{color:var(--steel);font-weight:600}
+.tabs{display:flex;gap:4px;margin-top:18px;border-bottom:2px solid var(--line);overflow-x:auto}
+.tabs button{flex:none;min-height:44px;padding:0 16px;border:0;background:none;cursor:pointer;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;margin-bottom:-2px}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
+.hide{flex-basis:100%;background:none;border:1px solid var(--line);border-radius:6px;min-height:36px;padding:0 10px;cursor:pointer;font-size:14px;color:var(--mute);white-space:nowrap}
+.hide:hover{color:var(--ink);border-color:var(--mute)}
 .empty,.err{padding:40px 0;text-align:center;color:var(--mute)}
 @media(max-width:1100px){.bar{grid-template-columns:repeat(3,minmax(0,1fr))}.bar .q{grid-column:1/-1}}
 @media(max-width:900px){.bar{grid-template-columns:repeat(2,minmax(0,1fr))}.bar .q{grid-column:1/-1}}
-@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr)}.tabs button{padding:0 10px}.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.chip{flex:none}}
 </style>
 </head>
 <body>
@@ -65,6 +70,11 @@ input[type=range]{width:100%;height:44px;accent-color:var(--steel)}
   <p class="sub" id="sub">Recommandations tirées de ma bibliothèque Steam.</p>
   <span class="sample" id="sample" hidden></span>
 
+  <div class="tabs" role="tablist" id="tabs">
+    <button role="tab" data-tab="all" id="tab-all">À découvrir</button>
+    <button role="tab" data-tab="fav" id="tab-fav">Favoris</button>
+    <button role="tab" data-tab="hidden" id="tab-hidden">Déjà joués</button>
+  </div>
   <div class="bar">
     <div class="q"><label for="q">Rechercher</label><input type="search" id="q" placeholder="Titre, genre, raison…"></div>
     <div><label for="own">Statut</label><select id="own"><option value="">Tous</option><option value="buy">À acheter</option><option value="owned">Déjà possédés</option></select></div>
@@ -77,7 +87,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--steel)}
   </div>
   <div class="chips" id="chips" role="group" aria-label="Genres"></div>
   <div class="meta"><span id="count"></span>
-    <span><button class="link" id="favOnly" aria-pressed="false">Mes favoris</button><button class="link" id="reset">Réinitialiser</button></span></div>
+    <button class="link" id="reset">Réinitialiser les filtres</button></div>
   <div class="grid" id="grid"><p class="empty">Chargement des recommandations…</p></div>
 </main>
 <script>
@@ -87,7 +97,8 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const KEY = 'reco-jeux-v2';
 const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
 const saved = load();
-const st = { q: '', own: '', like: '', price: 50, hours: 120, sort: 'match', genres: [], favOnly: false, favs: [], ...saved };
+const st = { q: '', own: '', like: '', price: 50, hours: 120, sort: 'match', genres: [], tab: 'all', favs: [], hidden: [], ...saved };
+delete st.favOnly;
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch {} };
 let games = [];
 
@@ -115,6 +126,7 @@ function card(g) {
         ${g.hours != null ? `<span title="Durée indicative">≈ ${esc(g.hours)} h</span>` : ''}
         ${g.owned ? '<span class="own">Possédé</span>' : g.price != null ? `<span>${esc(eur(Number(g.price)))}</span>` : ''}
         ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">Page Steam</a>` : ''}
+        <button class="hide" data-hide="${esc(g.title)}">${st.hidden.includes(g.title) ? 'Réafficher' : 'Déjà joué, cacher'}</button>
       </div>
     </div></article>`;
 }
@@ -123,8 +135,12 @@ function render() {
   $('priceV').textContent = st.price >= 50 ? 'tous' : eur(st.price);
   $('hoursV').textContent = st.hours >= 120 ? 'toutes' : st.hours + ' h';
   for (const b of $('chips').children) b.setAttribute('aria-pressed', st.genres.includes(b.dataset.g));
-  $('favOnly').setAttribute('aria-pressed', st.favOnly);
-  $('favOnly').textContent = st.favOnly ? 'Tous les jeux' : `Mes favoris (${st.favs.length})`;
+  const known = new Set(games.map(g => g.title));
+  const nFav = st.favs.filter(t => known.has(t) && !st.hidden.includes(t)).length, nHid = st.hidden.filter(t => known.has(t)).length;
+  $('tab-all').textContent = `À découvrir (${games.length - nHid})`;
+  $('tab-fav').textContent = `Favoris (${nFav})`;
+  $('tab-hidden').textContent = `Déjà joués (${nHid})`;
+  for (const b of $('tabs').children) b.setAttribute('aria-selected', b.dataset.tab === st.tab);
   const q = st.q.trim().toLowerCase();
   let list = games.filter(g =>
     (!q || [g.title, g.why, ...sims(g), ...(g.genres || [])].join(' ').toLowerCase().includes(q)) &&
@@ -133,13 +149,15 @@ function render() {
     (st.price >= 50 || g.owned || (g.price ?? 0) <= st.price) &&
     (st.hours >= 120 || (g.hours ?? 0) <= st.hours) &&
     st.genres.every(x => (g.genres || []).includes(x)) &&
-    (!st.favOnly || st.favs.includes(g.title)));
+    (st.tab === 'hidden' ? st.hidden.includes(g.title) : !st.hidden.includes(g.title) && (st.tab !== 'fav' || st.favs.includes(g.title))));
   const by = { match: (a, b) => (b.match ?? 0) - (a.match ?? 0), price: (a, b) => (a.price ?? 0) - (b.price ?? 0),
     hours: (a, b) => (a.hours ?? 0) - (b.hours ?? 0), title: (a, b) => a.title.localeCompare(b.title, 'fr') }[st.sort];
   list.sort(by);
-  $('count').textContent = `${list.length} jeu${list.length > 1 ? 'x' : ''} sur ${games.length}`;
+  const pool = st.tab === 'hidden' ? nHid : st.tab === 'fav' ? nFav : games.length - nHid;
+  $('count').textContent = `${list.length} jeu${list.length > 1 ? 'x' : ''} sur ${pool}`;
   $('grid').innerHTML = list.length ? list.map(card).join('')
-    : '<p class="empty">Aucun jeu ne correspond à ces filtres.</p>';
+    : `<p class="empty">${st.tab === 'hidden' && !nHid ? 'Aucun jeu caché. Clique sur « Déjà joué, cacher » sous un jeu pour le ranger ici.'
+      : st.tab === 'fav' && !nFav ? 'Aucun favori. Clique sur l’étoile d’un jeu pour l’ajouter.' : 'Aucun jeu ne correspond à ces filtres.'}</p>`;
   save();
 }
 
@@ -167,8 +185,10 @@ $('chips').addEventListener('click', e => { const b = e.target.closest('.chip');
   const g = b.dataset.g; st.genres = st.genres.includes(g) ? st.genres.filter(x => x !== g) : [...st.genres, g]; render(); });
 $('grid').addEventListener('click', e => { const b = e.target.closest('.fav'); if (!b) return;
   const t = b.dataset.fav; st.favs = st.favs.includes(t) ? st.favs.filter(x => x !== t) : [...st.favs, t]; render(); });
-$('favOnly').addEventListener('click', () => { st.favOnly = !st.favOnly; render(); });
-$('reset').addEventListener('click', () => { Object.assign(st, { q: '', own: '', like: '', price: 50, hours: 120, sort: 'match', genres: [], favOnly: false });
+$('grid').addEventListener('click', e => { const b = e.target.closest('.hide'); if (!b) return;
+  const t = b.dataset.hide; st.hidden = st.hidden.includes(t) ? st.hidden.filter(x => x !== t) : [...st.hidden, t]; render(); });
+$('tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (!b) return; st.tab = b.dataset.tab; render(); });
+$('reset').addEventListener('click', () => { Object.assign(st, { q: '', own: '', like: '', price: 50, hours: 120, sort: 'match', genres: [] });
   $('q').value = ''; $('own').value = ''; $('like').value = ''; $('price').value = 50; $('hours').value = 120; $('sort').value = 'match'; render(); });
 
 fetch('recommendations.json', { cache: 'no-cache' })
