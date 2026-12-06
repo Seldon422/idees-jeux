@@ -1,259 +1,160 @@
 {
  "generated": "2026-12-06",
  "sample": false,
- "note": "Mise à jour selon tes retours du 6 déc. (19 jeux retirés). Prix : API Steam, 6 déc. 2026. Durées : estimations indicatives. Avis : les plus utiles de l'année sur Steam.",
+ "note": "2e mise à jour selon tes retours du 6 déc. : jeux plus récents, en 3D, moins connus. Prix : API Steam, 6 déc. 2026. Durées : estimations indicatives. Avis : les plus utiles de l'année sur Steam.",
  "games": [
   {
-   "title": "Dome Keeper",
-   "appid": 1637320,
+   "title": "Project Wingman",
+   "appid": 895870,
    "genres": [
-    "Incrémental",
-    "Roguelite",
-    "Actif"
+    "Aviation",
+    "Action",
+    "Arcade"
    ],
-   "why": "Tu creuses toi-même sous ton dôme pour ramener des ressources, puis tu remontes défendre la base contre les vagues : la boucle « récolter, améliorer » avec beaucoup d'action.",
+   "why": "Combat aérien arcade spectaculaire, très proche d'Ace Combat : missions, escadrilles et campagne qui ne lâche pas.",
    "similar": [
-    "Can 'Em All",
-    "MineMogul"
+    "Ace Combat 8",
+    "War Thunder"
    ],
    "hours": 15,
-   "price": 17.99,
-   "match": 93
-  },
-  {
-   "title": "Slay the Spire 2",
-   "appid": 2868840,
-   "genres": [
-    "Roguelite",
-    "Deckbuilder"
-   ],
-   "why": "La suite du deckbuilder roguelite de référence, en accès anticipé. Pour tes centaines d'heures sur Isaac et ton goût des runs.",
-   "similar": [
-    "The Binding of Isaac",
-    "Balatro",
-    "FTL",
-    "Mewgenics"
-   ],
-   "hours": 40,
-   "price": 22.99,
-   "match": 93,
-   "reviews": {
-    "pos": {
-     "author": "master_elite_EZ",
-     "hours": 630.6,
-     "text": "En tant que joueur expérimenté de Slay the Spire 1, quelques remarques :",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561198067609196/recommended/2868840/"
-    }
-   }
-  },
-  {
-   "title": "Roboquest",
-   "appid": 692890,
-   "genres": [
-    "FPS",
-    "Roguelite",
-    "Action"
-   ],
-   "why": "FPS roguelite très nerveux, builds variés et coop, dans la veine de tes runs récents.",
-   "similar": [
-    "Witchfire",
-    "SULFUR"
-   ],
-   "hours": 20,
    "price": 24.99,
-   "match": 82,
-   "reviews": {
-    "pos": {
-     "author": "Angious_",
-     "hours": 22.2,
-     "text": "Pas mal non ? C'est français.",
-     "lang": "french",
-     "url": "https://steamcommunity.com/id/angious_/recommended/692890/"
-    }
-   }
-  },
-  {
-   "title": "Captain of Industry",
-   "appid": 1594320,
-   "owned": true,
-   "played": 2.8,
-   "genres": [
-    "Gestion",
-    "Automatisation"
-   ],
-   "why": "Chaînes de production industrielles à grande échelle, pour l'amateur de Factorio.",
-   "similar": [
-    "Factorio"
-   ],
-   "hours": 80,
-   "reviews": {
-    "pos": {
-     "author": "Cedbarbarian",
-     "hours": 71.3,
-     "text": "Première fois que je mets un commentaire sur Steam.",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561198065861841/recommended/1594320/"
-    },
-    "neg": {
-     "author": "Maarv20",
-     "hours": 370.2,
-     "text": "il faut un dlc pour pouvoir transporter les matériaux en fusions , chose qui est pas normal…",
-     "lang": "french",
-     "url": "https://steamcommunity.com/profiles/76561198011909014/recommended/1594320/"
-    }
-   }
-  },
-  {
-   "title": "Gunfire Reborn",
-   "appid": 1217060,
-   "genres": [
-    "FPS",
-    "Roguelite",
-    "Coop"
-   ],
-   "why": "FPS roguelite au tir précis : armes, talents et parchemins à combiner à chaque run, seul ou à quatre. La suite logique de Roboquest.",
-   "similar": [
-    "Roboquest",
-    "Witchfire",
-    "SULFUR"
-   ],
-   "hours": 30,
-   "price": 16.79,
    "match": 95
   },
   {
-   "title": "ULTRAKILL",
-   "appid": 1229490,
+   "title": "Nuclear Option",
+   "appid": 2168680,
    "genres": [
-    "FPS",
-    "Action",
-    "Actif"
+    "Aviation",
+    "Simulation",
+    "Combiné"
    ],
-   "why": "FPS ultra-nerveux noté au style : mouvement, parades et combos en permanence. Pour le côté très actif que tu recherches.",
+   "why": "Avions, hélicoptères et véhicules dans une guerre en temps réel, entre l'arcade et la simu : le pont entre War Thunder et Ace Combat.",
    "similar": [
-    "Roboquest",
-    "Witchfire"
-   ],
-   "hours": 25,
-   "price": 21.49,
-   "match": 92
-  },
-  {
-   "title": "MULLET MADJACK",
-   "appid": 2111190,
-   "genres": [
-    "FPS",
-    "Roguelite",
-    "Actif"
-   ],
-   "why": "FPS roguelite frénétique où chaque salle se joue en quelques secondes, avec des améliorations à chaque étage.",
-   "similar": [
-    "Roboquest",
-    "SULFUR"
-   ],
-   "hours": 12,
-   "price": 19.95,
-   "match": 90
-  },
-  {
-   "title": "Deep Rock Galactic",
-   "appid": 548430,
-   "genres": [
-    "FPS",
-    "Coop",
-    "Extraction"
-   ],
-   "why": "Shooter coop PvE de mineurs nains : creuser, récolter et tenir face aux vagues. Très en promo en ce moment (-70 %).",
-   "similar": [
-    "Helldivers 2",
-    "SULFUR"
-   ],
-   "hours": 80,
-   "price": 8.99,
-   "match": 89
-  },
-  {
-   "title": "Satisfactory",
-   "appid": 526870,
-   "genres": [
-    "Automatisation",
-    "Gestion",
-    "1re personne"
-   ],
-   "why": "Usines géantes à construire à la 1re personne : l'automatisation de Factorio, en exploration 3D. En promo (-30 %).",
-   "similar": [
-    "Factorio",
-    "Captain of Industry"
-   ],
-   "hours": 120,
-   "price": 27.29,
-   "match": 91
-  },
-  {
-   "title": "Dyson Sphere Program",
-   "appid": 1366540,
-   "genres": [
-    "Automatisation",
-    "Gestion",
-    "Espace"
-   ],
-   "why": "Automatisation à l'échelle d'une galaxie : chaînes de production entre planètes jusqu'à la sphère de Dyson.",
-   "similar": [
-    "Factorio"
-   ],
-   "hours": 80,
-   "price": 13.43,
-   "match": 88
-  },
-  {
-   "title": "shapez 2",
-   "appid": 2162800,
-   "genres": [
-    "Automatisation",
-    "Puzzle"
-   ],
-   "why": "Automatisation pure, sans combat : des lignes de production de formes de plus en plus folles. -50 % en ce moment.",
-   "similar": [
-    "Factorio"
+    "War Thunder",
+    "Ace Combat 8"
    ],
    "hours": 40,
-   "price": 14.49,
-   "match": 84
+   "price": 20.49,
+   "match": 94
   },
   {
-   "title": "Timberborn",
-   "appid": 1062090,
+   "title": "Manor Lords",
+   "appid": 1363080,
    "genres": [
     "City builder",
-    "Colonie",
-    "Gestion"
+    "Médiéval",
+    "Stratégie"
    ],
-   "why": "Colonie de castors qui gère l'eau, les barrages et les sécheresses : gestion fine dans l'esprit de Foundation et RimWorld.",
+   "why": "Village médiéval organique sans grille, saisons et batailles : la suite naturelle de Foundation. En promo (-35 %).",
    "similar": [
     "Foundation",
-    "RimWorld"
+    "Queen's Domain"
    ],
-   "hours": 50,
-   "price": 23.79,
-   "match": 86
+   "hours": 40,
+   "price": 25.99,
+   "match": 93
   },
   {
-   "title": "Against the Storm",
-   "appid": 1336490,
+   "title": "Farthest Frontier",
+   "appid": 1044720,
    "genres": [
     "City builder",
-    "Roguelite",
-    "Gestion"
+    "Survie",
+    "Médiéval"
    ],
-   "why": "City builder en parties courtes : chaque colonie est une run, avec une progression entre elles. Gestion et roguelite réunis.",
+   "why": "Colonie de pionniers exigeante : agriculture, hiver, maladies et raids, en 3D réaliste.",
    "similar": [
     "Foundation",
     "RimWorld"
    ],
    "hours": 60,
+   "price": 33.99,
+   "match": 89
+  },
+  {
+   "title": "Workers & Resources: Soviet Republic",
+   "appid": 784150,
+   "genres": [
+    "Gestion",
+    "Automatisation",
+    "Simulation"
+   ],
+   "why": "Gestion d'une république soviétique de A à Z : logistique, chaînes de production, transports. Très profond, et -75 % en ce moment.",
+   "similar": [
+    "Factorio",
+    "Captain of Industry"
+   ],
+   "hours": 100,
+   "price": 9.99,
+   "match": 88
+  },
+  {
+   "title": "FOUNDRY",
+   "appid": 983870,
+   "genres": [
+    "Automatisation",
+    "1re personne",
+    "Gestion"
+   ],
+   "why": "Usine voxel à la 1re personne : creuser, automatiser et agrandir sans limite, entre Satisfactory et Factorio.",
+   "similar": [
+    "Satisfactory",
+    "Factorio"
+   ],
+   "hours": 60,
    "price": 29.99,
+   "match": 86
+  },
+  {
+   "title": "Schedule I",
+   "appid": 3164500,
+   "genres": [
+    "Incrémental",
+    "1re personne",
+    "Actif"
+   ],
+   "why": "Business à la 1re personne : produire, livrer, embaucher et automatiser. La boucle « récolter, vendre, améliorer » de MineMogul, en plus actif.",
+   "similar": [
+    "MineMogul",
+    "Can 'Em All"
+   ],
+   "hours": 30,
+   "price": 19.5,
    "match": 87
+  },
+  {
+   "title": "Abiotic Factor",
+   "appid": 427410,
+   "genres": [
+    "Survie",
+    "FPS",
+    "Coop"
+   ],
+   "why": "Survie et craft coop dans un labo souterrain envahi, avec du vrai combat et de l'exploration. Très bien noté.",
+   "similar": [
+    "SULFUR",
+    "Witchfire"
+   ],
+   "hours": 50,
+   "price": 33.99,
+   "match": 85
+  },
+  {
+   "title": "Trepang2",
+   "appid": 1164940,
+   "genres": [
+    "FPS",
+    "Action",
+    "Actif"
+   ],
+   "why": "FPS solo nerveux et brutal (ralentis, glissades, combats au corps à corps), court et intense. -80 % en ce moment.",
+   "similar": [
+    "Witchfire",
+    "SULFUR"
+   ],
+   "hours": 8,
+   "price": 5.99,
+   "match": 84
   }
  ]
 }
