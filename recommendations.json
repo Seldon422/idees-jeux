@@ -1,0 +1,422 @@
+{
+ "generated": "2026-12-06",
+ "sample": false,
+ "note": "Tiré de l'analyse de ta bibliothèque (482 entrées, 14 048 h) et de ton goût récent pour les incrémentaux courts. Prix : API Steam, 6 déc. 2026. Durées : estimations indicatives.",
+ "games": [
+  {
+   "title": "A Game About Digging A Hole",
+   "appid": 3244220,
+   "genres": [
+    "Incrémental",
+    "Court",
+    "1re personne"
+   ],
+   "why": "Creuser, vendre, améliorer sa pelle, à la 1re personne : la boucle de Can 'Em All en une soirée. Environ 19 000 avis.",
+   "similar": [
+    "Can 'Em All",
+    "MineMogul"
+   ],
+   "hours": 3,
+   "price": 2.49,
+   "match": 97
+  },
+  {
+   "title": "Nodebuster",
+   "appid": 3107330,
+   "genres": [
+    "Incrémental",
+    "Court"
+   ],
+   "why": "Incrémental court et nerveux, où chaque run débloque de nouvelles améliorations. Environ 14 000 avis.",
+   "similar": [
+    "Can 'Em All",
+    "One Million Coins"
+   ],
+   "hours": 5,
+   "price": 2.99,
+   "match": 95
+  },
+  {
+   "title": "(the) Gnorp Apologue",
+   "appid": 1473350,
+   "genres": [
+    "Incrémental",
+    "Court"
+   ],
+   "why": "Incrémental avec une vraie fin, plein de mécaniques qui s'emboîtent, environ 11 h.",
+   "similar": [
+    "Can 'Em All"
+   ],
+   "hours": 11,
+   "price": 5.69,
+   "match": 94
+  },
+  {
+   "title": "Shelldiver",
+   "appid": 3862670,
+   "genres": [
+    "Incrémental",
+    "Court",
+    "Exploration"
+   ],
+   "why": "Plongée, pêche et arbre de compétences : une boucle « récolter, vendre, améliorer » d'environ 3 h.",
+   "similar": [
+    "Can 'Em All",
+    "MineMogul"
+   ],
+   "hours": 3,
+   "price": 4.99,
+   "match": 92
+  },
+  {
+   "title": "Trainatic",
+   "appid": 3208560,
+   "genres": [
+    "Incrémental",
+    "Court",
+    "Action"
+   ],
+   "why": "Un train armé qui rase tout pour s'améliorer, en 3 à 5 h.",
+   "similar": [
+    "Can 'Em All"
+   ],
+   "hours": 4,
+   "price": 5.89,
+   "match": 91
+  },
+  {
+   "title": "Tower Wizard",
+   "appid": 3372980,
+   "genres": [
+    "Incrémental",
+    "Court",
+    "Idle"
+   ],
+   "why": "Idle/clicker de sorcier, environ 12 h pour tout finir.",
+   "similar": [
+    "One Million Coins",
+    "Fortune Mill"
+   ],
+   "hours": 12,
+   "price": 2.99,
+   "match": 89
+  },
+  {
+   "title": "Ballionaire",
+   "appid": 2667120,
+   "genres": [
+    "Roguelite",
+    "Pachinko"
+   ],
+   "why": "Roguelite pachinko où l'on construit des combos de plus en plus fous, si CloverPit et BALL x PIT t'ont plu.",
+   "similar": [
+    "CloverPit",
+    "BALL x PIT"
+   ],
+   "hours": 15,
+   "price": 12.34,
+   "match": 88
+  },
+  {
+   "title": "Oxygen Not Included",
+   "appid": 457140,
+   "genres": [
+    "Gestion",
+    "Colonie",
+    "Automatisation"
+   ],
+   "why": "Colonie sous terre avec gestion fine des ressources, de l'air et des machines : le croisement de RimWorld et de Factorio. 97 % d'avis positifs sur environ 144 000.",
+   "similar": [
+    "RimWorld",
+    "Factorio"
+   ],
+   "hours": 100,
+   "price": 22.99,
+   "match": 96
+  },
+  {
+   "title": "Slay the Spire 2",
+   "appid": 2868840,
+   "genres": [
+    "Roguelite",
+    "Deckbuilder"
+   ],
+   "why": "La suite du deckbuilder roguelite de référence, en accès anticipé. Pour tes centaines d'heures sur Isaac et ton goût des runs.",
+   "similar": [
+    "The Binding of Isaac",
+    "Balatro",
+    "FTL",
+    "Mewgenics"
+   ],
+   "hours": 40,
+   "price": 22.99,
+   "match": 93
+  },
+  {
+   "title": "ARC Raiders",
+   "appid": 1808500,
+   "genres": [
+    "FPS",
+    "Extraction",
+    "PvPvE"
+   ],
+   "why": "Shooter d'extraction PvPvE contre des machines et d'autres joueurs, entre la tension de Hunt et la coop de Helldivers 2.",
+   "similar": [
+    "PUBG",
+    "Hunt: Showdown",
+    "Helldivers 2"
+   ],
+   "hours": 60,
+   "price": 39.99,
+   "match": 90
+  },
+  {
+   "title": "Squad",
+   "appid": 393380,
+   "genres": [
+    "Simu militaire",
+    "FPS",
+    "Équipe"
+   ],
+   "why": "Simulation militaire en grandes équipes, véhicules et logistique : le prolongement naturel de War Thunder, Hell Let Loose et Arma 3. 81 % positif sur environ 246 000 avis.",
+   "similar": [
+    "War Thunder",
+    "Hell Let Loose",
+    "Arma 3"
+   ],
+   "hours": 100,
+   "price": 16.99,
+   "match": 88
+  },
+  {
+   "title": "Clair Obscur: Expedition 33",
+   "appid": 1903340,
+   "genres": [
+    "RPG",
+    "Narratif",
+    "Tour par tour"
+   ],
+   "why": "RPG narratif très bien noté (Metacritic 91), combats au tour par tour avec esquives en temps réel. Pour le joueur de The Witcher 3 et DOS2.",
+   "similar": [
+    "The Witcher 3",
+    "Divinity: Original Sin 2"
+   ],
+   "hours": 40,
+   "price": 47.99,
+   "match": 86
+  },
+  {
+   "title": "Pathfinder: Wrath of the Righteous – Enhanced Edition",
+   "appid": 1184370,
+   "genres": [
+    "CRPG",
+    "Tactique",
+    "RPG"
+   ],
+   "why": "CRPG massif et profond, dans la lignée de Baldur's Gate 3, DOS2 et Rogue Trader. Souvent en promo autour de 10 €.",
+   "similar": [
+    "Baldur's Gate 3",
+    "Divinity: Original Sin 2",
+    "Rogue Trader"
+   ],
+   "hours": 90,
+   "price": 19.99,
+   "match": 84
+  },
+  {
+   "title": "Roboquest",
+   "appid": 692890,
+   "genres": [
+    "FPS",
+    "Roguelite",
+    "Action"
+   ],
+   "why": "FPS roguelite très nerveux, builds variés et coop, dans la veine de tes runs récents.",
+   "similar": [
+    "Witchfire",
+    "SULFUR"
+   ],
+   "hours": 20,
+   "price": 24.99,
+   "match": 82
+  },
+  {
+   "title": "Subnautica 2",
+   "appid": 1962700,
+   "genres": [
+    "Survie",
+    "Craft",
+    "Exploration"
+   ],
+   "why": "Survie et exploration sous-marine, en accès anticipé. Commence par Subnautica 1, que tu possèdes déjà.",
+   "similar": [
+    "Subnautica"
+   ],
+   "hours": 25,
+   "price": 29.99,
+   "match": 78
+  },
+  {
+   "title": "Subnautica",
+   "appid": 264710,
+   "owned": true,
+   "played": 0.4,
+   "genres": [
+    "Survie",
+    "Craft",
+    "Exploration"
+   ],
+   "why": "Référence de la survie-exploration, à peine lancée. Idéal avant Subnautica 2.",
+   "similar": [],
+   "hours": 40
+  },
+  {
+   "title": "Lies of P",
+   "appid": 1627720,
+   "owned": true,
+   "played": 0.5,
+   "genres": [
+    "Soulslike",
+    "Action-RPG"
+   ],
+   "why": "Soulslike exigeant et très soigné, pour prolonger Elden Ring.",
+   "similar": [
+    "Elden Ring"
+   ],
+   "hours": 35
+  },
+  {
+   "title": "Hearts of Iron IV",
+   "appid": 394360,
+   "owned": true,
+   "played": 0.3,
+   "genres": [
+    "Grande stratégie",
+    "Seconde Guerre mondiale"
+   ],
+   "why": "Grande stratégie de la Seconde Guerre mondiale, disponible en partage familial. Pour le fan de Stellaris et de War Thunder.",
+   "similar": [
+    "Stellaris",
+    "War Thunder"
+   ],
+   "hours": 100
+  },
+  {
+   "title": "Total War: WARHAMMER III",
+   "appid": 1142710,
+   "owned": true,
+   "played": 1.5,
+   "genres": [
+    "Grande stratégie",
+    "RTS"
+   ],
+   "why": "Campagne au tour par tour et grandes batailles en temps réel : de quoi remplir le créneau 4X / RTS.",
+   "similar": [
+    "Stellaris"
+   ],
+   "hours": 100
+  },
+  {
+   "title": "Kenshi",
+   "appid": 233860,
+   "owned": true,
+   "played": 2.5,
+   "genres": [
+    "Colonie",
+    "Survie",
+    "RPG"
+   ],
+   "why": "Monde ouvert rude où l'on finit par bâtir sa propre colonie, très proche de l'esprit RimWorld.",
+   "similar": [
+    "RimWorld"
+   ],
+   "hours": 80
+  },
+  {
+   "title": "Captain of Industry",
+   "appid": 1594320,
+   "owned": true,
+   "played": 2.8,
+   "genres": [
+    "Gestion",
+    "Automatisation"
+   ],
+   "why": "Chaînes de production industrielles à grande échelle, pour l'amateur de Factorio.",
+   "similar": [
+    "Factorio"
+   ],
+   "hours": 80
+  },
+  {
+   "title": "Frostpunk 2",
+   "appid": 1601580,
+   "owned": true,
+   "played": 4.9,
+   "genres": [
+    "Gestion",
+    "City builder"
+   ],
+   "why": "City builder de survie avec choix politiques, dans la veine de tes jeux de gestion récents.",
+   "similar": [
+    "Foundation",
+    "RimWorld"
+   ],
+   "hours": 25
+  },
+  {
+   "title": "Rising Storm 2: Vietnam",
+   "appid": 418460,
+   "owned": true,
+   "played": 0,
+   "genres": [
+    "FPS",
+    "Simu militaire"
+   ],
+   "why": "FPS militaire en grandes équipes, jamais lancé, entre CoD MW2 et Hell Let Loose.",
+   "similar": [
+    "Call of Duty: Modern Warfare 2",
+    "Hell Let Loose"
+   ],
+   "hours": 50
+  },
+  {
+   "title": "Sleeping Dogs: Definitive Edition",
+   "appid": 307690,
+   "owned": true,
+   "played": 0,
+   "genres": [
+    "Action",
+    "Monde ouvert"
+   ],
+   "why": "Action en monde ouvert à Hong Kong, courte et jamais lancée.",
+   "similar": [],
+   "hours": 25
+  },
+  {
+   "title": "Once Human",
+   "appid": 2139460,
+   "owned": true,
+   "played": 0,
+   "genres": [
+    "Survie",
+    "Craft",
+    "MMO"
+   ],
+   "why": "Survie-craft en monde partagé, gratuit et jamais lancé.",
+   "similar": [],
+   "hours": 60
+  },
+  {
+   "title": "Outlast 2",
+   "appid": 414700,
+   "owned": true,
+   "played": 0,
+   "genres": [
+    "Horreur"
+   ],
+   "why": "Horreur courte et intense, jamais lancée : pour une soirée.",
+   "similar": [],
+   "hours": 8
+  }
+ ]
+}

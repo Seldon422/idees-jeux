@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mes prochains jeux</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sobre, comme un lanceur de jeux bien rangé.
+   IDEA: une étagère de boîtes de jeux, chaque boîte avec son étiquette de compatibilité.
+   PICTURE: la grille de boîtes elle-même, jaquettes générées par titre.
+   COLOUR and TYPE: acier sombre, bleu acier, rouge signal ; Chakra Petch + Barlow.
+   LAYOUT: titre modeste, barre de filtres, grille ; une colonne sous 600px. */
+:root{color-scheme:light dark;--bg:light-dark(#e9ecef,#121619);--panel:light-dark(#ffffff,#1b2126);--ink:light-dark(#14181c,#e8ecef);--mute:light-dark(#57616b,#9aa6b1);--line:light-dark(#d3d9df,#2a333b);--steel:light-dark(#2f5d84,#7fb2db);--red:#e0393e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(5vw,16px);max-width:1340px;margin:0 auto}
+h1{font:700 clamp(32px,5vw,46px)/1.05 "Chakra Petch",sans-serif;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--mute);margin:0}
+.sample{display:inline-block;margin-top:8px;font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+.bar{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(5,minmax(0,1fr));gap:10px;margin-top:20px;align-items:end}
+label{display:block;font-size:13px;color:var(--mute);font-weight:600;margin-bottom:4px}
+input,select,button{font:inherit;font-size:16px;color:var(--ink)}
+input[type=search],select{width:100%;height:44px;padding:0 12px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+input[type=range]{width:100%;height:44px;accent-color:var(--steel)}
+:focus-visible{outline:3px solid var(--steel);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--panel);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--steel);border-color:var(--steel);color:light-dark(#fff,#0d1114)}
+.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;margin-top:16px;color:var(--mute);font-size:15px}
+.link{background:none;border:0;color:var(--steel);cursor:pointer;min-height:44px;padding:0 4px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:18px;margin-top:8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.cover{position:relative;aspect-ratio:460/215;padding:14px 16px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.55));}
+.cover b{position:relative;z-index:1;font:700 clamp(22px,2.4vw,27px)/1.05 "Chakra Petch",sans-serif;text-shadow:0 2px 6px rgba(0,0,0,.4);text-wrap:balance}
+.cover i{position:absolute;right:-8px;top:-30px;font:700 150px/1 "Chakra Petch",sans-serif;opacity:.16;font-style:normal}
+.score{position:absolute;z-index:1;top:12px;left:14px;background:rgba(0,0,0,.55);border-radius:6px;padding:2px 8px;font-weight:600;font-size:14px}
+.fav{position:absolute;z-index:1;top:6px;right:6px;width:44px;height:44px;border:0;border-radius:22px;background:rgba(0,0,0,.35);cursor:pointer;display:grid;place-items:center}
+.fav svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2}
+.fav[aria-pressed=true] svg{fill:var(--red);stroke:var(--red)}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;border:1px solid var(--line);border-radius:5px;padding:1px 7px;color:var(--mute)}
+.why{margin:0}
+.like{margin:0;font-size:15px;color:var(--mute)}.like strong{color:var(--ink)}
+.foot{margin-top:auto;display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);padding-top:10px;font-size:15px}
+.foot span{white-space:nowrap}
+.foot a{margin-left:auto;color:var(--red);font-weight:600;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.foot a:hover{text-decoration:underline}
+.own{color:var(--steel);font-weight:600}
+.empty,.err{padding:40px 0;text-align:center;color:var(--mute)}
+@media(max-width:1100px){.bar{grid-template-columns:repeat(3,minmax(0,1fr))}.bar .q{grid-column:1/-1}}
+@media(max-width:900px){.bar{grid-template-columns:repeat(2,minmax(0,1fr))}.bar .q{grid-column:1/-1}}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main class="band">
+  <h1>Mes prochains jeux</h1>
+  <p class="sub" id="sub">Recommandations tirées de ma bibliothèque Steam.</p>
+  <span class="sample" id="sample" hidden></span>
+
+  <div class="bar">
+    <div class="q"><label for="q">Rechercher</label><input type="search" id="q" placeholder="Titre, genre, raison…"></div>
+    <div><label for="own">Statut</label><select id="own"><option value="">Tous</option><option value="buy">À acheter</option><option value="owned">Déjà possédés</option></select></div>
+    <div><label for="like">Ressemble à</label><select id="like"><option value="">Tous mes jeux</option></select></div>
+    <div><label for="price">Prix max : <span id="priceV"></span></label><input type="range" id="price" min="1" max="50" step="1"></div>
+    <div><label for="hours">Durée max : <span id="hoursV"></span></label><input type="range" id="hours" min="2" max="120" step="1"></div>
+    <div><label for="sort">Trier par</label><select id="sort">
+      <option value="match">Compatibilité</option><option value="price">Prix croissant</option>
+      <option value="hours">Durée croissante</option><option value="title">Titre</option></select></div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Genres"></div>
+  <div class="meta"><span id="count"></span>
+    <span><button class="link" id="favOnly" aria-pressed="false">Mes favoris</button><button class="link" id="reset">Réinitialiser</button></span></div>
+  <div class="grid" id="grid"><p class="empty">Chargement des recommandations…</p></div>
+</main>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY = 'reco-jeux-v2';
+const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
+const saved = load();
+const st = { q: '', own: '', like: '', price: 50, hours: 120, sort: 'match', genres: [], favOnly: false, favs: [], ...saved };
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch {} };
+let games = [];
+
+const eur = n => n === 0 ? 'Gratuit' : n.toLocaleString('fr-FR', { style: 'currency', currency: 'EUR' });
+const sims = g => [].concat(g.similar || []).filter(Boolean);
+const hue = s => { let h = 0; for (const c of s) h = (h * 31 + c.codePointAt(0)) % 360; return h; };
+const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>';
+
+function card(g) {
+  const h = hue(g.title), fav = st.favs.includes(g.title);
+  const url = g.url || (g.appid ? `https://store.steampowered.com/app/${Number(g.appid)}/` : '');
+  return `<article class="card">
+    <div class="cover" style="background:linear-gradient(135deg,hsl(${h} 45% 32%),hsl(${(h + 40) % 360} 55% 18%))">
+      <i aria-hidden="true">${esc((g.title.match(/\p{L}|\d/u) || [''])[0].toUpperCase())}</i>
+      ${g.match != null ? `<span class="score">${esc(g.match)} % compatible</span>` : ''}
+      <button class="fav" data-fav="${esc(g.title)}" aria-pressed="${fav}" aria-label="Favori : ${esc(g.title)}">${star}</button>
+      <b>${esc(g.title)}</b>
+    </div>
+    <div class="body">
+      <div class="tags">${(g.genres || []).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
+      <p class="why">${esc(g.why)}</p>
+      ${sims(g).length ? `<p class="like">Parce que tu as aimé ${sims(g).map(x => `<strong>${esc(x)}</strong>`).join(', ')}</p>` : ''}
+      ${g.owned ? `<p class="like">Déjà dans ta bibliothèque : ${g.played ? esc(String(g.played).replace('.', ',')) + ' h jouée' + (g.played >= 2 ? 's' : '') : 'jamais lancé'}</p>` : ''}
+      <div class="foot">
+        ${g.hours != null ? `<span title="Durée indicative">≈ ${esc(g.hours)} h</span>` : ''}
+        ${g.owned ? '<span class="own">Possédé</span>' : g.price != null ? `<span>${esc(eur(Number(g.price)))}</span>` : ''}
+        ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">Page Steam</a>` : ''}
+      </div>
+    </div></article>`;
+}
+
+function render() {
+  $('priceV').textContent = st.price >= 50 ? 'tous' : eur(st.price);
+  $('hoursV').textContent = st.hours >= 120 ? 'toutes' : st.hours + ' h';
+  for (const b of $('chips').children) b.setAttribute('aria-pressed', st.genres.includes(b.dataset.g));
+  $('favOnly').setAttribute('aria-pressed', st.favOnly);
+  $('favOnly').textContent = st.favOnly ? 'Tous les jeux' : `Mes favoris (${st.favs.length})`;
+  const q = st.q.trim().toLowerCase();
+  let list = games.filter(g =>
+    (!q || [g.title, g.why, ...sims(g), ...(g.genres || [])].join(' ').toLowerCase().includes(q)) &&
+    (!st.like || sims(g).includes(st.like)) &&
+    (!st.own || (st.own === 'owned') === !!g.owned) &&
+    (st.price >= 50 || g.owned || (g.price ?? 0) <= st.price) &&
+    (st.hours >= 120 || (g.hours ?? 0) <= st.hours) &&
+    st.genres.every(x => (g.genres || []).includes(x)) &&
+    (!st.favOnly || st.favs.includes(g.title)));
+  const by = { match: (a, b) => (b.match ?? 0) - (a.match ?? 0), price: (a, b) => (a.price ?? 0) - (b.price ?? 0),
+    hours: (a, b) => (a.hours ?? 0) - (b.hours ?? 0), title: (a, b) => a.title.localeCompare(b.title, 'fr') }[st.sort];
+  list.sort(by);
+  $('count').textContent = `${list.length} jeu${list.length > 1 ? 'x' : ''} sur ${games.length}`;
+  $('grid').innerHTML = list.length ? list.map(card).join('')
+    : '<p class="empty">Aucun jeu ne correspond à ces filtres.</p>';
+  save();
+}
+
+function setup(data) {
+  games = (data.games || []).filter(g => g && g.title);
+  if (data.note || data.sample) { $('sample').hidden = false; $('sample').textContent = data.note || 'Données d’exemple'; }
+  if (!data.sample && data.generated) $('sub').textContent = `Recommandations tirées de ma bibliothèque Steam, mises à jour le ${new Date(data.generated + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}.`;
+  const genres = [...new Set(games.flatMap(g => g.genres || []))].sort((a, b) => a.localeCompare(b, 'fr'));
+  $('chips').innerHTML = genres.map(g => `<button class="chip" data-g="${esc(g)}" aria-pressed="false">${esc(g)}</button>`).join('');
+  const likes = [...new Set(games.flatMap(sims))].sort((a, b) => a.localeCompare(b, 'fr'));
+  $('like').insertAdjacentHTML('beforeend', likes.map(l => `<option>${esc(l)}</option>`).join(''));
+  st.genres = st.genres.filter(g => genres.includes(g));
+  if (!likes.includes(st.like)) st.like = '';
+  $('q').value = st.q; $('own').value = st.own; $('like').value = st.like; $('price').value = st.price; $('hours').value = st.hours; $('sort').value = st.sort;
+  render();
+}
+
+$('q').addEventListener('input', e => { st.q = e.target.value; render(); });
+$('like').addEventListener('change', e => { st.like = e.target.value; render(); });
+$('own').addEventListener('change', e => { st.own = e.target.value; render(); });
+$('price').addEventListener('input', e => { st.price = +e.target.value; render(); });
+$('hours').addEventListener('input', e => { st.hours = +e.target.value; render(); });
+$('sort').addEventListener('change', e => { st.sort = e.target.value; render(); });
+$('chips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return;
+  const g = b.dataset.g; st.genres = st.genres.includes(g) ? st.genres.filter(x => x !== g) : [...st.genres, g]; render(); });
+$('grid').addEventListener('click', e => { const b = e.target.closest('.fav'); if (!b) return;
+  const t = b.dataset.fav; st.favs = st.favs.includes(t) ? st.favs.filter(x => x !== t) : [...st.favs, t]; render(); });
+$('favOnly').addEventListener('click', () => { st.favOnly = !st.favOnly; render(); });
+$('reset').addEventListener('click', () => { Object.assign(st, { q: '', own: '', like: '', price: 50, hours: 120, sort: 'match', genres: [], favOnly: false });
+  $('q').value = ''; $('own').value = ''; $('like').value = ''; $('price').value = 50; $('hours').value = 120; $('sort').value = 'match'; render(); });
+
+fetch('recommendations.json', { cache: 'no-cache' })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(setup)
+  .catch(err => { $('grid').innerHTML = `<p class="err">Impossible de charger recommendations.json (${esc(err.message)}). Ouvre la page via un serveur web.</p>`; });
+}
+</script>
+</body>
+</html>
