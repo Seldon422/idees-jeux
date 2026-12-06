@@ -68,6 +68,9 @@ input[type=range]{width:100%;height:44px;accent-color:var(--steel)}
 .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
 .hide{flex:1 1 calc(50% - 7px);background:none;border:1px solid var(--line);border-radius:6px;min-height:36px;padding:0 10px;cursor:pointer;font-size:14px;color:var(--mute);white-space:nowrap}
 .hide:hover{color:var(--ink);border-color:var(--mute)}
+.upd{min-height:40px;padding:0 14px;border-radius:8px;border:0;background:var(--red);color:#fff;font-weight:600;cursor:pointer;margin-right:6px}
+.upd:disabled{opacity:.6;cursor:default}
+#updMsg{flex-basis:100%;text-align:right;font-size:14px}#updMsg:empty{display:none}
 .empty,.err{padding:40px 0;text-align:center;color:var(--mute)}
 @media(max-width:1100px){.bar{grid-template-columns:repeat(3,minmax(0,1fr))}.bar .q{grid-column:1/-1}}
 @media(max-width:900px){.bar{grid-template-columns:repeat(2,minmax(0,1fr))}.bar .q{grid-column:1/-1}}
@@ -97,8 +100,8 @@ input[type=range]{width:100%;height:44px;accent-color:var(--steel)}
       <option value="hours">Durée croissante</option><option value="title">Titre</option></select></div>
   </div>
   <div class="chips" id="chips" role="group" aria-label="Genres"></div>
-  <div class="meta"><span id="count"></span>
-    <span><button class="link" id="copy">Copier mes retours</button><button class="link" id="reset">Réinitialiser les filtres</button></span></div>
+  <div class="meta"><span id="count"></span><span id="updMsg" role="status"></span>
+    <span><button class="upd" id="upd">Mettre à jour mes propositions</button><button class="link" id="copy">Copier mes retours</button><button class="link" id="reset">Réinitialiser les filtres</button></span></div>
   <div class="grid" id="grid"><p class="empty">Chargement des recommandations…</p></div>
 </main>
 <script>
@@ -110,7 +113,20 @@ const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; }
 const saved = load();
 const st = { q: '', own: '', like: '', price: 50, hours: 120, sort: 'match', genres: [], tab: 'all', favs: [], hidden: [], dislikes: [], ...saved };
 delete st.favOnly;
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch {} };
+let db = null, lastSync = '';
+const pick = () => JSON.stringify({ favs: st.favs, hidden: st.hidden, dislikes: st.dislikes });
+let busy = false, again = false, timer = 0;
+async function push() {
+  if (!db) return;
+  if (busy) { again = true; return; }
+  const cur = pick(); if (cur === lastSync) return;
+  busy = true;
+  try { await db.doc('prefs/state').set({ ...JSON.parse(cur), updatedAt: new Date().toISOString() }); lastSync = cur; }
+  catch (e) { if (e && e.code !== 'unavailable') db = null; }
+  busy = false; if (again) { again = false; push(); }
+}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch {}
+  clearTimeout(timer); timer = setTimeout(push, 800); };
 let games = [];
 
 const eur = n => n === 0 ? 'Gratuit' : n.toLocaleString('fr-FR', { style: 'currency', currency: 'EUR' });
@@ -219,9 +235,26 @@ $('grid').addEventListener('click', e => { const b = e.target.closest('.fav'); i
   const t = b.dataset.fav; st.favs = st.favs.includes(t) ? st.favs.filter(x => x !== t) : [...st.favs, t]; render(); });
 $('grid').addEventListener('click', e => { const b = e.target.closest('.hide'); if (!b) return;
   const t = b.dataset.t, k = b.dataset.list; st[k] = st[k].includes(t) ? st[k].filter(x => x !== t) : [...st[k], t]; render(); });
+const feedback = () => { const known = new Set(games.map(g => g.title)), f = a => a.filter(t => known.has(t));
+  return `Mes retours sur les recommandations :\n- Pas pour moi : ${f(st.dislikes).join(', ') || 'aucun'}\n- Déjà joués : ${f(st.hidden).join(', ') || 'aucun'}\n- Favoris : ${f(st.favs).join(', ') || 'aucun'}`; };
+$('upd').addEventListener('click', async () => {
+  const b = $('upd'), msg = t => $('updMsg').textContent = t;
+  const cm = window.claude && window.claude.use ? await window.claude.use('comments').catch(() => null) : null;
+  let ok = false;
+  try { ok = !!cm && (await cm.canSendToClaude()) === 'available'; } catch {}
+  if (!ok) { msg('La mise à jour en un clic marche dans Claude. Ici, utilise « Copier mes retours » et colle le texte dans la conversation.'); return; }
+  b.disabled = true; msg('Envoi…');
+  try {
+    clearTimeout(timer); await push();
+    await cm.sendToClaude({ anchor: await cm.anchorFor(b), text: `Mets à jour mes propositions de jeux : retire les jeux déjà joués et ceux qui ne sont pas pour moi, garde mes favoris, et propose de nouveaux jeux dans le même esprit.\n\n${feedback()}` });
+    msg('Demande envoyée : Claude met la liste à jour et republie la page, la réponse arrive dans les commentaires.');
+  } catch (e) {
+    msg(e && e.code === 'consent_required' ? 'Autorise la page à commenter pour toi, puis réessaie.' : 'Envoi impossible pour le moment. Utilise « Copier mes retours ».');
+  }
+  b.disabled = false;
+});
 $('copy').addEventListener('click', () => {
-  const known = new Set(games.map(g => g.title)), f = a => a.filter(t => known.has(t));
-  const txt = `Mes retours sur les recommandations :\n- Pas pour moi : ${f(st.dislikes).join(', ') || 'aucun'}\n- Déjà joués : ${f(st.hidden).join(', ') || 'aucun'}\n- Favoris : ${f(st.favs).join(', ') || 'aucun'}`;
+  const txt = feedback();
   const b = $('copy'), done = m => { b.textContent = m; setTimeout(() => b.textContent = 'Copier mes retours', 2000); };
   try { navigator.clipboard.writeText(txt).then(() => done('Copié, colle-le dans la conversation'), () => done('Copie refusée')); } catch { done('Copie refusée'); }
 });
@@ -235,10 +268,18 @@ $('reset').addEventListener('click', () => { Object.assign(st, { q: '', own: '',
 
 const getJson = (u, opt) => fetch(u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .catch(e => { if (opt) return {}; throw e; });
+const loadPrefs = () => !(window.claude && window.claude.use) ? Promise.resolve() : Promise.race([
+  window.claude.use('db').then(async d => { if (!d) return;
+    const snap = await d.doc('prefs/state').get(); db = d;
+    if (snap.exists) { const x = snap.data() || {};
+      for (const k of ['favs', 'hidden', 'dislikes']) if (Array.isArray(x[k])) st[k] = x[k].filter(t => typeof t === 'string');
+      lastSync = pick(); return true; } push(); }).catch(() => {}),
+  new Promise(r => setTimeout(r, 10000))]);
 Promise.all([getJson('recommendations.json'), getJson('reviews.json', true)])
   .then(([data, rv]) => {
     for (const g of data.games || []) { const x = rv[String(g.appid)]; if (x && (x.pos || x.neg)) g.reviews = { ...g.reviews, ...x }; }
     setup(data);
+    loadPrefs().then(changed => { if (changed) render(); });
   })
   .catch(err => { $('grid').innerHTML = `<p class="err">Impossible de charger recommendations.json (${esc(err.message)}). Ouvre la page via un serveur web.</p>`; });
 }
