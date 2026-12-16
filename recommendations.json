@@ -1,200 +1,147 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-16",
  "sample": false,
- "note": "Liste refaite selon ta demande : jeux solo avec une fin satisfaisante, et gestion aux mécaniques originales. Tous vérifiés absents de ta bibliothèque Steam. Prix : API Steam, 6 déc. 2026. Durées : estimations indicatives.",
+ "note": "Mise à jour du 16 déc. : tu connais les grands classiques, donc place aux sorties marquantes de 2025-2026. Tous absents de ta bibliothèque Steam (liste du 6 déc.). Prix : API Steam, 16 déc. 2026. Durées : estimations indicatives.",
  "games": [
   {
-   "title": "Outer Wilds",
-   "appid": 753640,
+   "title": "Blue Prince",
+   "appid": 1569580,
    "genres": [
     "Solo",
     "Avec une fin",
-    "Exploration",
-    "Mystère"
+    "Énigmes",
+    "Original"
    ],
-   "why": "Un système solaire à explorer pour percer un mystère : on ne progresse qu'en comprenant, pas en s'améliorant. L'intérêt grandit à chaque découverte et la fin est l'une des plus marquantes du jeu vidéo.",
+   "why": "Un manoir dont tu choisis les pièces chaque jour, comme on pioche des cartes, pour atteindre la mystérieuse pièce 46. Le but est clair, l'intérêt grandit à chaque indice. Parmi les jeux les plus salués de 2025.",
    "similar": [
-    "Subnautica",
-    "The Witcher 3"
-   ],
-   "hours": 22,
-   "price": 22.99,
-   "match": 96
-  },
-  {
-   "title": "Sekiro: Shadows Die Twice",
-   "appid": 814380,
-   "genres": [
-    "Solo",
-    "Avec une fin",
-    "Action",
-    "Soulslike"
-   ],
-   "why": "Le soulslike le plus net de FromSoftware : une histoire linéaire, des boss qui marquent chaque étape, et une vraie fin. Pour le joueur d'Elden Ring et de Dark Souls III.",
-   "similar": [
-    "ELDEN RING",
-    "DARK SOULS III"
+    "Outer Wilds",
+    "The Binding of Isaac"
    ],
    "hours": 40,
-   "price": 59.99,
-   "match": 93
+   "price": 29.99,
+   "match": 94
   },
   {
-   "title": "Titanfall 2",
-   "appid": 1237970,
+   "title": "DOOM: The Dark Ages",
+   "appid": 3017860,
    "genres": [
     "Solo",
     "Avec une fin",
     "FPS",
     "Action"
    ],
-   "why": "Campagne FPS courte et inventive, avec un mécanisme nouveau à chaque niveau et un rythme sans temps mort. Souvent citée comme l'une des meilleures campagnes FPS.",
+   "why": "Le préquel médiéval de DOOM Eternal (2025) : campagne solo, bouclier et combats plus lourds. Une suite directe à un jeu que tu possèdes.",
    "similar": [
-    "Call of Duty: Modern Warfare 2",
+    "DOOM Eternal",
     "Witchfire"
    ],
-   "hours": 9,
-   "price": 29.99,
-   "match": 91
+   "hours": 20,
+   "price": 49.99,
+   "match": 92
   },
   {
-   "title": "God of War",
-   "appid": 1593500,
+   "title": "007 First Light",
+   "appid": 3768760,
    "genres": [
     "Solo",
     "Avec une fin",
     "Action",
-    "Aventure"
+    "Infiltration"
    ],
-   "why": "Aventure solo très écrite, avec des combats qui s'enrichissent au fil du voyage et un but clair du début à la fin.",
+   "why": "Sorti en mai 2026 par les auteurs d'Hitman : la jeunesse de James Bond, une campagne d'infiltration et d'action avec plusieurs façons d'aborder chaque mission. -50 % en ce moment.",
    "similar": [
-    "The Witcher 3",
-    "ELDEN RING"
+    "METAL GEAR SOLID V: THE PHANTOM PAIN"
    ],
-   "hours": 30,
-   "price": 49.99,
+   "hours": 20,
+   "price": 39.99,
    "match": 90
   },
   {
-   "title": "Metro Exodus",
-   "appid": 412020,
+   "title": "PRAGMATA",
+   "appid": 3357650,
    "genres": [
     "Solo",
     "Avec une fin",
-    "FPS",
-    "Post-apo"
+    "Action",
+    "Science-fiction"
    ],
-   "why": "FPS narratif à travers la Russie post-apocalyptique : de grandes zones à fouiller, du craft, et un voyage qui avance vers un but précis.",
+   "why": "Sorti en avril 2026 chez Capcom : jeu de tir à la 3e personne sur la Lune, où il faut pirater les ennemis pendant le combat. Une histoire solo complète. -34 % en ce moment.",
    "similar": [
-    "Fallout 4",
-    "Generation Zero"
+    "CONTROL Ultimate Edition"
    ],
-   "hours": 25,
-   "price": 29.99,
+   "hours": 15,
+   "price": 39.59,
    "match": 88
   },
   {
-   "title": "CONTROL Ultimate Edition",
-   "appid": 870780,
+   "title": "Atomfall",
+   "appid": 801800,
+   "genres": [
+    "Solo",
+    "Avec une fin",
+    "Survie",
+    "Enquête"
+   ],
+   "why": "Survie et action dans la campagne anglaise après une catastrophe nucléaire (2025). On mène l'enquête librement, sans marqueurs, jusqu'à plusieurs fins possibles.",
+   "similar": [
+    "Fallout 4",
+    "Metro Exodus"
+   ],
+   "hours": 20,
+   "price": 49.99,
+   "match": 87
+  },
+  {
+   "title": "Mafia: The Old Country",
+   "appid": 1941540,
    "genres": [
     "Solo",
     "Avec une fin",
     "Action",
-    "Surnaturel"
+    "Narratif"
    ],
-   "why": "Action à la 3e personne dans un bâtiment fédéral surnaturel : des pouvoirs qui se débloquent au fil de l'histoire et un mystère qu'on résout jusqu'au bout. -85 % en ce moment.",
+   "why": "Aventure linéaire dans la Sicile des années 1900 (2025) : une histoire courte et bien menée, avec un vrai début et une vraie fin. -40 % en ce moment.",
    "similar": [
-    "Fallout 4",
-    "Prey"
+    "Mafia: Definitive Edition"
    ],
-   "hours": 18,
-   "price": 5.99,
-   "match": 87
-  },
-  {
-   "title": "Indiana Jones et le Cercle Ancien",
-   "appid": 2677660,
-   "genres": [
-    "Solo",
-    "Avec une fin",
-    "Aventure",
-    "Énigmes"
-   ],
-   "why": "Aventure à la 1re personne faite d'exploration, d'énigmes et d'infiltration, avec une histoire bouclée. Très bien reçue.",
-   "similar": [
-    "The Witcher 3",
-    "Assassin's Creed Odyssey"
-   ],
-   "hours": 22,
-   "price": 69.99,
+   "hours": 14,
+   "price": 38.99,
    "match": 85
   },
   {
-   "title": "IXION",
-   "appid": 1113120,
+   "title": "The Outer Worlds 2",
+   "appid": 1449110,
    "genres": [
-    "Gestion",
-    "Espace",
-    "Avec une fin"
+    "Solo",
+    "Avec une fin",
+    "RPG",
+    "FPS"
    ],
-   "why": "Gestion d'une station spatiale en voyage, découpée en chapitres avec une histoire et une fin : on gère l'énergie, la coque et le moral, ce qui change des city builders habituels. -72 % en ce moment.",
+   "why": "RPG à la 1re personne d'Obsidian (2025) : choix qui pèsent, humour, et une campagne qui se termine.",
    "similar": [
-    "Frostpunk 2",
-    "Stellaris"
+    "Fallout 4",
+    "Starfield"
    ],
-   "hours": 25,
-   "price": 9.51,
-   "match": 90
+   "hours": 35,
+   "price": 69.99,
+   "match": 83
   },
   {
-   "title": "The Wandering Village",
-   "appid": 1121960,
+   "title": "Anno 117: Pax Romana",
+   "appid": 3274580,
    "genres": [
     "Gestion",
     "City builder",
-    "Original"
+    "Antiquité"
    ],
-   "why": "Ton village est construit sur le dos d'une créature géante qui marche : il faut gérer la relation avec elle autant que ses habitants. Une mécanique qu'on ne retrouve nulle part ailleurs.",
+   "why": "Le dernier Anno (fin 2025), à l'époque romaine. Tu n'as jamais joué à un Anno : chaînes de production entre îles, commerce et besoins des habitants, des mécaniques que tu n'as pas encore usées.",
    "similar": [
     "Foundation",
-    "Timberborn"
+    "Factorio"
    ],
-   "hours": 20,
-   "price": 7.39,
-   "match": 86
-  },
-  {
-   "title": "They Are Billions",
-   "appid": 644930,
-   "genres": [
-    "Gestion",
-    "Stratégie",
-    "Avec une fin"
-   ],
-   "why": "Bâtir une colonie steampunk qui doit tenir face à des vagues de milliers de zombies : la gestion sous pression constante, avec une campagne à terminer.",
-   "similar": [
-    "RimWorld",
-    "Frostpunk 2"
-   ],
-   "hours": 40,
-   "price": 29.99,
+   "hours": 60,
+   "price": 59.99,
    "match": 84
-  },
-  {
-   "title": "Dorfromantik",
-   "appid": 1455840,
-   "genres": [
-    "Gestion",
-    "Puzzle",
-    "Original"
-   ],
-   "why": "Construction par tuiles, entre puzzle et city builder : on pose un paysage pièce par pièce pour remplir des objectifs. Court, original et apaisant.",
-   "similar": [
-    "Foundation"
-   ],
-   "hours": 20,
-   "price": 12.99,
-   "match": 80
   }
  ]
 }
