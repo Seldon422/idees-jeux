@@ -1,8 +1,48 @@
 {
  "generated": "2026-12-16",
  "sample": false,
- "note": "Mise à jour du 16 déc. : tu connais les grands classiques, donc place aux sorties marquantes de 2025-2026. Tous absents de ta bibliothèque Steam (liste du 6 déc.). Prix : API Steam, 16 déc. 2026. Durées : estimations indicatives.",
+ "note": "Mise à jour du 16 déc. : tu connais les grands classiques, donc place aux sorties marquantes de 2025-2026, et à des FPS avec la longévité de Witchfire. Tous absents de ta bibliothèque Steam (liste du 6 déc.). Prix : API Steam, 16 déc. 2026. Durées : estimations indicatives.",
  "games": [
+  {
+   "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+   "appid": 1643320,
+   "genres": [
+    "Solo",
+    "Avec une fin",
+    "FPS",
+    "Survie",
+    "Monde ouvert"
+   ],
+   "why": "FPS de survie en monde ouvert dans la Zone : équipement à améliorer, anomalies, factions et une longue campagne avec plusieurs fins. La longévité de Witchfire, dans l'esprit de Metro et SULFUR. -40 % en ce moment.",
+   "similar": [
+    "Witchfire",
+    "SULFUR",
+    "Fallout 4"
+   ],
+   "hours": 80,
+   "price": 35.99,
+   "match": 95
+  },
+  {
+   "title": "Returnal",
+   "appid": 1649240,
+   "genres": [
+    "Solo",
+    "Avec une fin",
+    "Action",
+    "Roguelite",
+    "Science-fiction"
+   ],
+   "why": "Jeu de tir roguelite exigeant sur une planète hostile, avec une histoire qui se dévoile cycle après cycle jusqu'à sa fin. Bien plus long et profond que Roboquest, proche de Witchfire dans l'esprit.",
+   "similar": [
+    "Witchfire",
+    "Roboquest",
+    "The Binding of Isaac"
+   ],
+   "hours": 40,
+   "price": 59.99,
+   "match": 93
+  },
   {
    "title": "Blue Prince",
    "appid": 1569580,
@@ -90,23 +130,6 @@
    "hours": 20,
    "price": 49.99,
    "match": 87
-  },
-  {
-   "title": "Mafia: The Old Country",
-   "appid": 1941540,
-   "genres": [
-    "Solo",
-    "Avec une fin",
-    "Action",
-    "Narratif"
-   ],
-   "why": "Aventure linéaire dans la Sicile des années 1900 (2025) : une histoire courte et bien menée, avec un vrai début et une vraie fin. -40 % en ce moment.",
-   "similar": [
-    "Mafia: Definitive Edition"
-   ],
-   "hours": 14,
-   "price": 38.99,
-   "match": 85
   },
   {
    "title": "The Outer Worlds 2",
